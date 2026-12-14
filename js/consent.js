@@ -3,6 +3,13 @@
  * Conforme Loi 25 (Québec) et RGPD (UE).
  * Google Analytics ne se charge qu'après consentement explicite.
  */
+/* Année du pied de page : met à jour <span data-annee>. */
+(function () {
+  var y = String(new Date().getFullYear());
+  var els = document.querySelectorAll('[data-annee]');
+  for (var i = 0; i < els.length; i++) { els[i].textContent = y; }
+})();
+
 (function () {
   'use strict';
 
