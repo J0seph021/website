@@ -170,7 +170,7 @@
         <p>Chez G.A. Logix, on code des logiciels forestiers au Québec depuis des années. On a vu ce désordre de près, sur de vrais chantiers. Cet article explique une approche concrète pour en sortir: la couche cartographique en ligne, partagée et éditable, du bureau jusqu'au terrain.</p>
 
         <h2>Le vrai coût du shapefile par courriel</h2>
-        <p>Le fichier envoyé en pièce jointe a un défaut de naissance: dès qu'il quitte ton ordinateur, il devient une copie. Et les copies se multiplient.</p>
+        <p>Le fichier envoyé en pièce jointe a un défaut de naissance: dès qu'il quitte votre ordinateur, il devient une copie. Et les copies se multiplient.</p>
         <p>Et le courriel n'est même pas le pire: dans une bonne partie du métier, les cartes voyagent encore sur une clé USB qui passe de main en main, du bureau au camion.</p>
         <p>Voici ce que ça produit dans la vraie vie:</p>
         <ul>
@@ -182,7 +182,7 @@
         <p>Aucune de ces frictions n'apparaît clairement dans un rapport de fin de saison. Mais mises bout à bout, elles font la différence entre une opération qui roule et une qui patine.</p>
 
         <h2>L'alternative: une couche qui vit en ligne</h2>
-        <p>L'idée est simple. Au lieu de faire voyager un fichier, tu publies ta couche cartographique en ligne, à un seul endroit, et tout le monde la consulte.</p>
+        <p>L'idée est simple. Au lieu de faire voyager un fichier, vous publiez votre couche cartographique en ligne, à un seul endroit, et tout le monde la consulte.</p>
         <p>Concrètement, l'ingénieure prépare son projet dans son SIG (QGIS, ArcMap ou ArcGIS Pro): elle règle la symbologie, l'ordre des couches, la visibilité. Puis, en quelques clics, elle publie le tout en ligne. La couche devient accessible, partagée et à jour, du bureau jusqu'au terrain.</p>
         <p>Ce qui change:</p>
         <ul>
@@ -190,7 +190,7 @@
           <li>Une donnée consultable partout. Une couche publiée selon des standards ouverts se consomme depuis n'importe quel client compatible: un autre SIG, un navigateur web, l'application de terrain.</li>
           <li>Une symbologie conservée. L'ordre, la visibilité et l'apparence des couches sont préservés du bureau au terrain, pas juste la géométrie brute.</li>
         </ul>
-        <p>Un point important, pour rester honnête: ce n'est pas un nuage magique qui devine tes intentions. Quand tu mets ta couche à jour, tu la republies, et c'est cette version à jour que ton équipe retrouve. L'objectif n'est pas la magie, c'est la fin des versions fantômes.</p>
+        <p>Un point important, pour rester honnête: ce n'est pas un nuage magique qui devine vos intentions. Quand vous mettez votre couche à jour, vous la republiez, et c'est cette version à jour que votre équipe retrouve. L'objectif n'est pas la magie, c'est la fin des versions fantômes.</p>
 
         <h2>Bureau et terrain sur la même carte</h2>
         <p>La force de cette approche, c'est qu'elle referme la boucle entre le bureau et le bois.</p>
@@ -201,8 +201,8 @@
 
         <h2>Des standards ouverts, pas une prison</h2>
         <p>Il y a une question qu'un dirigeant devrait toujours poser avant d'adopter un outil: si je change d'idée dans deux ans, est-ce que ma donnée est prisonnière?</p>
-        <p>Avec cette approche, la réponse est non. Les couches sont publiées selon des protocoles ouverts et des formats standards (comme le GeoJSON). Ta donnée n'est pas enfermée dans un format maison. Elle reste portable, lisible par les grands outils du marché, et à toi.</p>
-        <p>Ce choix n'est pas cosmétique. Il protège ton organisation contre la dépendance à un seul éditeur. Et il te permet de brancher la couche à ce que tu utilises déjà.</p>
+        <p>Avec cette approche, la réponse est non. Les couches sont publiées selon des protocoles ouverts et des formats standards (comme le GeoJSON). Votre donnée n'est pas enfermée dans un format maison. Elle reste portable, lisible par les grands outils du marché, et à vous.</p>
+        <p>Ce choix n'est pas cosmétique. Il protège votre organisation contre la dépendance à un seul éditeur. Et il vous permet de brancher la couche à ce que vous utilisez déjà.</p>
         <div class="article__table-wrap">
         <table>
           <thead><tr><th>Approche</th><th>Circulation de la donnée</th><th>Version qui fait foi</th><th>Portabilité</th></tr></thead>
@@ -217,29 +217,29 @@
         <p>Une précision pour les géomaticiens qui liront ceci: l'objectif n'est pas de partager des shapefiles en ligne, c'est de sortir du shapefile comme mode de coordination. Ce qu'on sert en ligne, c'est une couche vectorielle vivante, via des services cartographiques ouverts, consultable et éditable depuis QGIS, ArcGIS ou un navigateur.</p>
         <p>C'est la même logique de service que celle des approches modernes: une base spatiale partagée comme PostGIS, ou les formats récents qui remplacent le vieux .shp multi-fichiers (GeoPackage, GeoParquet, GeoJSON). Le format n'est pas la finalité. La finalité, c'est une seule source de vérité, servie en ligne, jusque sur le terrain, par des équipes qui ne sont pas géomaticiennes. C'est là qu'est le vrai défi, et c'est là qu'on met notre énergie.</p>
 
-        <h2>Et si tu ne veux pas gérer de serveur?</h2>
+        <h2>Et si vous ne voulez pas gérer de serveur?</h2>
         <p>Publier une couche en ligne suppose un endroit où l'héberger. Toutes les organisations n'ont pas envie de monter et d'administrer leur propre infrastructure.</p>
-        <p>C'est pour ça qu'un service d'hébergement existe du côté de G.A. Logix: tu peux publier tes couches en ligne, synchronisées depuis ton SIG, sans avoir à gérer toi-même le serveur. Les modalités exactes se valident selon ton besoin, on en discute à la démo.</p>
+        <p>C'est pour ça qu'un service d'hébergement existe du côté de G.A. Logix: vous pouvez publier vos couches en ligne, synchronisées depuis votre SIG, sans avoir à gérer vous-même le serveur. Les modalités exactes se valident selon votre besoin, on en discute à la démo.</p>
         <p>L'important, c'est que la barrière technique ne devienne pas une excuse pour rester coincé dans le workflow des pièces jointes.</p>
 
-        <h2>La même logique sur tes trois plateformes SIG</h2>
-        <p>Un détail qui compte pour les équipes mixtes: cette capacité de publication existe sur les trois environnements SIG que G.A. Logix supporte, soit QGIS, ArcMap et ArcGIS Pro. Une bonne partie du code est partagée entre ces plateformes, ce qui veut dire une expérience cohérente, que ton monde soit sur du logiciel libre ou sur la suite Esri.</p>
-        <p>Autrement dit, tu n'as pas à uniformiser tout ton parc SIG pour profiter de la couche en ligne partagée. Chacun travaille avec l'outil qu'il connaît, et la couche, elle, reste commune.</p>
+        <h2>La même logique sur vos trois plateformes SIG</h2>
+        <p>Un détail qui compte pour les équipes mixtes: cette capacité de publication existe sur les trois environnements SIG que G.A. Logix supporte, soit QGIS, ArcMap et ArcGIS Pro. Une bonne partie du code est partagée entre ces plateformes, ce qui veut dire une expérience cohérente, que votre monde soit sur du logiciel libre ou sur la suite Esri.</p>
+        <p>Autrement dit, vous n'avez pas à uniformiser tout votre parc SIG pour profiter de la couche en ligne partagée. Chacun travaille avec l'outil qu'il connaît, et la couche, elle, reste commune.</p>
 
         <h2>Par où commencer</h2>
-        <p>Si le shapefile par courriel est encore ton mode de coordination par défaut, voici une façon simple d'amorcer le virage:</p>
+        <p>Si le shapefile par courriel est encore votre mode de coordination par défaut, voici une façon simple d'amorcer le virage:</p>
         <ol>
-          <li>Abonne-toi aux services de G.A. Logix pour activer la publication de couches en ligne et l'hébergement.</li>
-          <li>Choisis un chantier pilote, pas toute l'organisation d'un coup.</li>
-          <li>Prépare sa couche proprement dans ton SIG (symbologie, ordre, visibilité).</li>
-          <li>Publie-la en ligne et donne l'accès à l'équipe terrain.</li>
-          <li>Observe pendant une ou deux semaines: combien d'appels de « c'est quelle version » en moins?</li>
+          <li>Abonnez-vous aux services de G.A. Logix pour activer la publication de couches en ligne et l'hébergement.</li>
+          <li>Choisissez un chantier pilote, pas toute l'organisation d'un coup.</li>
+          <li>Préparez sa couche proprement dans votre SIG (symbologie, ordre, visibilité).</li>
+          <li>Publiez-la en ligne et donnez l'accès à l'équipe terrain.</li>
+          <li>Observez pendant une ou deux semaines: combien d'appels de « c'est quelle version » en moins?</li>
         </ol>
         <p>C'est souvent à cette étape-là que le déclic se fait. Quand une équipe goûte à une seule carte pour tout le monde, le retour aux pièces jointes devient difficile à défendre.</p>
 
         <h2>En résumé</h2>
-        <p>Le shapefile n'est pas mort, et il ne s'agit pas de le diaboliser. Il s'agit d'arrêter de le faire voyager par courriel pour coordonner une équipe. Une couche cartographique en ligne, partagée et éditable, publiée depuis ton SIG et consultable jusque sur le terrain, règle un problème banal mais coûteux: celui de la mauvaise version.</p>
-        <p>Chez G.A. Logix, on bâtit ces outils au Québec, pour des forestiers d'ici, en forêt publique comme en forêt privée. Si tu veux voir à quoi ressemblerait ta prochaine carte de chantier quand elle vit en ligne au lieu de circuler par courriel, demande ta démo gratuite en <a href="contact.html">nous contactant</a>.</p>
+        <p>Le shapefile n'est pas mort, et il ne s'agit pas de le diaboliser. Il s'agit d'arrêter de le faire voyager par courriel pour coordonner une équipe. Une couche cartographique en ligne, partagée et éditable, publiée depuis votre SIG et consultable jusque sur le terrain, règle un problème banal mais coûteux: celui de la mauvaise version.</p>
+        <p>Chez G.A. Logix, on bâtit ces outils au Québec, pour des forestiers d'ici, en forêt publique comme en forêt privée. Si vous voulez voir à quoi ressemblerait votre prochaine carte de chantier quand elle vit en ligne au lieu de circuler par courriel, demandez votre démo gratuite en <a href="contact.html">nous contactant</a>.</p>
 
         <!-- ARTICLES RÉCENTS -->
         <div class="related-posts fade-up">
@@ -247,7 +247,7 @@
           <div class="columns columns--3">
             <div class="related-post-card">
               <h4><a href="blog-siglogix-3-plateformes.html">SigLogix: la même carte SIG sur QGIS, ArcMap et ArcGIS Pro</a></h4>
-              <div class="blog-card__meta"><span>10 juin 2026</span> &middot; <span>Produit</span></div>
+              <div class="blog-card__meta"><span>2 juillet 2026</span> &middot; <span>Produit</span></div>
             </div>
             <div class="related-post-card">
               <h4><a href="blog-synclogix-tetes-abatteuse.html">SyncLogix: récupérer les données de tête d'abatteuse</a></h4>

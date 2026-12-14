@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<script src="/js/consent.js" defer></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VigieLogix: Web Portal for Forestry Job Site Tracking | G.A. Logix</title>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  <link rel="icon" type="image/png" sizes="96x96" href="../favicon-96x96.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png">
+  <link rel="manifest" href="../site.webmanifest">
+  <meta name="description" content="VigieLogix brings your job sites, machine GPS tracks, worked area and reports together in a web portal you share with your job providers.">
+  <meta property="og:title" content="VigieLogix: Web Portal for Forestry Job Site Tracking | G.A. Logix">
+  <meta property="og:description" content="Your job sites, machines and production, up to date in a browser: GPS tracks, production polygon, satellite progress and reports.">
+  <meta property="og:image" content="https://www.galogix.ca/images/og-galogix.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:url" content="https://www.galogix.ca/en/vigielogix.html">
+  <link rel="preload" as="image" href="images/hero-forest.webp" fetchpriority="high">
+  <link rel="canonical" href="https://www.galogix.ca/en/vigielogix.html">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_CA">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="alternate" hreflang="fr" href="https://www.galogix.ca/fr/vigielogix.html">
+  <link rel="alternate" hreflang="en" href="https://www.galogix.ca/en/vigielogix.html">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "VigieLogix",
+    "applicationCategory": "BusinessApplication",
+    "operatingSystem": "Web",
+    "description": "Web portal for forestry job site tracking: machine GPS tracks, production polygon, satellite progress imagery, reports and an assistant, shared between the contractor and their job providers.",
+    "url": "https://www.galogix.ca/en/vigielogix.html",
+    "inLanguage": ["fr-CA", "en-CA"],
+    "offers": {
+      "@type": "Offer",
+      "availability": "https://schema.org/InStock"
+    },
+    "author": {
+      "@type": "Organization",
+      "name": "G.A. Logix Logiciels inc.",
+      "url": "https://www.galogix.ca",
+      "telephone": "+1-819-252-2000",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "100 Route 165 Sud",
+        "addressLocality": "Plessisville",
+        "addressRegion": "QC",
+        "postalCode": "G6L 2Y2",
+        "addressCountry": "CA"
+      }
+    }
+  }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Text&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://www.galogix.ca/en/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Solutions",
+        "item": "https://www.galogix.ca/en/solutions.html"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "VigieLogix",
+        "item": "https://www.galogix.ca/en/vigielogix.html"
+      }
+    ]
+  }
+  </script>
+  <style>
+    /* ===== VigieLogix : aperçus d'écran et éléments propres à cette page ===== */
+    .sl-tags { display: flex; flex-wrap: wrap; gap: .5rem; margin: 1.25rem 0 0; }
+    .sl-tags li { background: var(--bg-warm); color: var(--primary); border: 1px solid #d6e2ec; border-radius: 999px; padding: .3rem .85rem; font-size: .9rem; font-weight: 600; }
+    .sl-links { margin-top: 1.25rem; font-size: .95rem; }
+    .sl-links a { font-weight: 600; }
+
+    .sl-app { background: #fff; border: 1px solid #e5e7eb; border-radius: 12px; box-shadow: var(--shadow-lg); overflow: hidden; font-size: .85rem; color: var(--text-dark); line-height: 1.4; }
+    .sl-app__bar { display: flex; align-items: center; gap: 1rem; background: var(--primary); color: #fff; padding: .6rem 1rem; flex-wrap: wrap; }
+    .sl-app__brand { font-weight: 700; letter-spacing: .01em; }
+    .sl-app__tabs { display: flex; gap: .85rem; font-size: .8rem; color: rgba(255,255,255,.75); flex-wrap: wrap; }
+    .sl-app__tabs .is-on { color: #fff; border-bottom: 2px solid #7cc0f2; }
+    .sl-app__body { padding: 1rem; background: var(--bg-light); }
+    .sl-kpis { display: grid; grid-template-columns: repeat(3, 1fr); gap: .6rem; margin-bottom: .9rem; }
+    .sl-kpi { background: #fff; border: 1px solid #e5e7eb; border-radius: 8px; padding: .55rem .7rem; }
+    .sl-kpi span { display: block; font-size: .72rem; color: var(--text-muted); }
+    .sl-kpi strong { font-size: 1.15rem; color: var(--primary); white-space: nowrap; }
+    .sl-table { width: 100%; border-collapse: collapse; background: #fff; border: 1px solid #e5e7eb; border-radius: 8px; overflow: hidden; }
+    .sl-table th { text-align: left; font-size: .72rem; text-transform: uppercase; letter-spacing: .04em; color: var(--text-muted); background: var(--bg-warm); padding: .45rem .6rem; }
+    .sl-table td { padding: .45rem .6rem; border-top: 1px solid #eef1f4; white-space: nowrap; }
+    .sl-table td.num, .sl-table th.num { text-align: right; font-variant-numeric: tabular-nums; }
+    .sl-caption { font-size: .8rem; color: var(--text-muted); text-align: center; margin-top: .6rem; }
+
+    .vl-toolbar { display: flex; justify-content: space-between; gap: .5rem; flex-wrap: wrap; font-size: .78rem; color: var(--text-muted); margin-bottom: .6rem; }
+    .vl-toolbar strong { color: var(--text-dark); }
+    .vl-map { display: block; width: 100%; height: auto; border: 1px solid #e5e7eb; border-radius: 8px; background: #e6ede4; }
+    .vl-legend { display: flex; flex-wrap: wrap; gap: .35rem .9rem; font-size: .74rem; color: var(--text-muted); margin: .55rem 0 .8rem; }
+    .vl-legend i { display: inline-block; width: 14px; height: 3px; border-radius: 2px; vertical-align: middle; margin-right: .35rem; }
+    .vl-legend i.vl-legend__area { height: 10px; background: rgba(245,200,66,.55); border: 1px solid #d9ad1f; }
+    .vl-app .sl-kpis { margin-bottom: 0; }
+
+    .vl-report { background: #fff; border: 1px solid #e5e7eb; border-radius: 12px; box-shadow: var(--shadow-lg); padding: 1rem; font-size: .85rem; color: var(--text-dark); line-height: 1.4; }
+    .vl-report__head { display: flex; justify-content: space-between; align-items: baseline; gap: .5rem; flex-wrap: wrap; border-bottom: 2px solid var(--primary); padding-bottom: .5rem; margin-bottom: .8rem; }
+    .vl-report__head strong { color: var(--primary); font-size: 1rem; }
+    .vl-report__head span { color: var(--text-muted); font-size: .78rem; }
+    .vl-report .sl-table tr.vl-total td { font-weight: 700; background: var(--bg-warm); }
+
+    .sl-steps { counter-reset: sl-step; }
+    .sl-steps .card { position: relative; }
+    .sl-steps .card__title { text-align: left; }
+    .sl-steps .card__title::before { counter-increment: sl-step; content: "0" counter(sl-step); display: block; font-family: 'Figtree', sans-serif; font-size: .8rem; font-weight: 700; letter-spacing: .08em; color: var(--primary-light); margin-bottom: .25rem; }
+
+    .sl-faq details { background: #fff; border: 1px solid #e5e7eb; border-radius: 10px; padding: 1rem 1.25rem; margin-bottom: .75rem; }
+    .sl-faq summary { cursor: pointer; font-weight: 600; color: var(--text-dark); }
+    .sl-faq details p { margin: .75rem 0 0; }
+
+    @media (max-width: 48em) {
+      .sl-kpi strong { font-size: 1rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="header" id="header">
+    <div class="container">
+      <a href="index.html" class="logo"><img src="images/logo-ga.webp" alt="G.A. Logix" width="568" height="262">G.A. Logix Software</a>
+      <nav class="nav" id="nav">
+        <li class="nav__item">
+          <a href="index.html" class="nav__link">Home</a>
+        </li>
+        <li class="nav__item">
+          <a href="a-propos.html" class="nav__link">About Us &#9662;</a>
+          <div class="nav__dropdown">
+            <a href="membres.html">Founding Members</a>
+          </div>
+        </li>
+        <li class="nav__item">
+          <a href="#" class="nav__link nav__link--active">Solutions &#9662;</a>
+          <div class="nav__dropdown">
+            <a href="forestlogix.html">ForestLogix</a>
+            <a href="mobilelogix.html">MobileLogix</a>
+            <a href="synclogix.html">SyncLogix</a>
+            <a href="tracklogix.html">TrackLogix</a>
+            <a href="siglogix.html">SIGLogix</a>
+            <a href="vigielogix.html">VigieLogix</a>
+            <a href="lumberlogix.html">LumberLogix</a>
+          </div>
+        </li>
+        <li class="nav__item">
+          <a href="#" class="nav__link">Products &amp; Services &#9662;</a>
+          <div class="nav__dropdown">
+            <a href="produits.html">Our Products</a>
+            <a href="developpement.html">Custom Development</a>
+          </div>
+        </li>
+        <li class="nav__item">
+          <a href="portfolio.html" class="nav__link">Portfolio</a>
+        </li>
+        <li class="nav__item">
+          <a href="actualites.html" class="nav__link">News</a>
+        </li>
+        <li class="nav__item">
+          <a href="contact.html" class="nav__link">Contact Us</a>
+        </li>
+        <li class="nav__item"><a href="https://espace.galogix.ca/connexion" class="nav__link nav__link--portal">Client portal</a></li>
+        <li class="nav__item nav__item--lang">
+          <a href="../fr/vigielogix.html" class="nav__link nav__link--lang">FR</a>
+        </li>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero hero--large">
+    <div class="hero__bg" style="background-image: url('images/hero-forest.webp');"></div>
+    <div class="hero__content">
+      <h1>VigieLogix</h1>
+      <p>Your job sites, machines and production, up to date in a browser, for you and your job providers</p>
+      <a href="contact.html#demo" class="btn btn--hero">Request a demo</a>
+    </div>
+  </section>
+
+  <!-- ===== INTRODUCTION ===== -->
+  <section class="section">
+    <div class="container">
+      <div class="feature fade-up">
+        <div class="feature__text">
+          <h2>What happens in the forest, visible from the office</h2>
+          <p><a href="forestlogix.html">ForestLogix</a> tablets and <a href="mobilelogix.html">MobileLogix</a> phones record machine GPS tracks and field entries. VigieLogix receives that data, puts it on a map, calculates the worked area and prepares the reports, with no re-entry.</p>
+          <p>The contractor follows every job site. Each job provider, the mill or licensee that hires the contractor, sees its own sites and nothing else. Everyone looks at the same numbers at the same time.</p>
+          <ul class="sl-tags">
+            <li>Nothing to install</li>
+            <li>English and French</li>
+            <li>Computer or tablet</li>
+          </ul>
+        </div>
+        <div>
+          <div class="sl-app vl-app" role="img" aria-label="Preview of the VigieLogix map: GPS tracks of three machines inside a job site boundary, treated area in yellow, area, hours and productivity">
+            <div class="sl-app__bar">
+              <span class="sl-app__brand">VigieLogix</span>
+              <span class="sl-app__tabs"><span>Job sites</span><span class="is-on">Map</span><span>Production</span><span>Reports</span></span>
+            </div>
+            <div class="sl-app__body">
+              <div class="vl-toolbar"><strong>Job site 118 · Green Lake sector</strong><span>October 1 to 12</span></div>
+            <svg class="vl-map" viewBox="0 0 400 230" aria-hidden="true" focusable="false">
+              <rect width="400" height="230" fill="#e6ede4"/>
+              <path d="M332 16 C362 8 394 24 390 52 C386 78 354 84 336 66 C322 52 314 26 332 16 Z" fill="#cfe3f1"/>
+              <path d="M0 214 C70 196 120 184 190 186 S320 200 400 176" fill="none" stroke="#c4bdae" stroke-width="5" stroke-linecap="round"/>
+              <polygon points="56,46 282,40 300,96 286,124 60,132 48,90" fill="#f5c842" fill-opacity=".4"/>
+              <polygon points="64,142 158,138 160,170 68,174" fill="#f5c842" fill-opacity=".4"/>
+              <polygon points="38,34 296,26 322,96 300,176 64,184 26,112" fill="none" stroke="#0C4466" stroke-width="2" stroke-dasharray="6 4"/>
+              <polyline points="62,52 276,46 280,62 60,68 58,84 288,78 292,94 56,100 58,116 286,110 284,124 62,128" fill="none" stroke="#2196F3" stroke-width="2.2" stroke-linejoin="round"/>
+              <polyline points="72,148 152,144 154,158 74,162 76,170 150,168" fill="none" stroke="#a35f12" stroke-width="2.2" stroke-linejoin="round"/>
+              <polyline points="120,188 128,130 200,124 210,188 250,120 262,192" fill="none" stroke="#1a5f2a" stroke-width="2.2" stroke-linejoin="round"/>
+              <circle cx="62" cy="128" r="5" fill="#2196F3" stroke="#fff" stroke-width="2"/>
+            </svg>
+              <div class="vl-legend"><span><i style="background:#2196F3"></i>Harvester 12</span><span><i style="background:#a35f12"></i>Harvester 15</span><span><i style="background:#1a5f2a"></i>Forwarder 7</span><span><i class="vl-legend__area"></i>Treated area</span></div>
+              <div class="sl-kpis">
+                <div class="sl-kpi"><span>Treated area</span><strong>42.6 ha</strong></div>
+                <div class="sl-kpi"><span>Work hours</span><strong>118 h</strong></div>
+                <div class="sl-kpi"><span>Productivity</span><strong>0.36 ha/h</strong></div>
+              </div>
+            </div>
+          </div>
+          <p class="sl-caption">Map preview (sample data)</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FEATURES ===== -->
+  <section class="section section--gray">
+    <div class="container">
+      <div class="section-heading fade-up">
+        <h2>The whole job site in one place</h2>
+        <p>From the job site file to the production report, with no files passed from hand to hand.</p>
+      </div>
+      <div class="columns columns--3">
+        <div class="card fade-up">
+          <h3 class="card__title">Job sites</h3>
+          <p>Contacts, assigned employees, documents, notes and reminders in a single file. A job site created in VigieLogix reaches the tablets at their next sync.</p>
+        </div>
+        <div class="card fade-up">
+          <h3 class="card__title">Map</h3>
+          <p>Each machine's GPS tracks, filtered by period, on the job site boundary. Add Quebec and Ontario public layers, LiDAR terrain or your own SHP, GeoJSON and KML files.</p>
+        </div>
+        <div class="card fade-up">
+          <h3 class="card__title">Production polygon</h3>
+          <p>The area actually worked, calculated from GPS tracks, machine by machine, with roads removed. The result exports to GeoJSON or CSV and can be sent back to the tablets.</p>
+        </div>
+        <div class="card fade-up">
+          <h3 class="card__title">Satellite progress</h3>
+          <p>Recent Sentinel-2 images, taken every 2 to 5 days, overlay the tracks so you can judge progress without driving out.</p>
+        </div>
+        <div class="card fade-up">
+          <h3 class="card__title">Reports</h3>
+          <p>Job site report, work progress and the status of tracks received, for the period you choose. Each report copies into an email or saves as a PDF.</p>
+        </div>
+        <div class="card fade-up">
+          <h3 class="card__title">Assistant</h3>
+          <p>Ask questions in English or French, typed or spoken. The assistant answers from the built-in guide and your job site data, and writes reports on request.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PRODUCTION ===== -->
+  <section class="section">
+    <div class="container">
+      <div class="feature feature--reverse fade-up">
+        <div class="feature__text">
+          <h2>Production measured on the actual ground</h2>
+          <p>The production polygon keeps only work points. It removes travel, breaks and stray points, widens each pass by the machine's working width, then merges the machines. It is the same processing as in <a href="siglogix.html">SIGLogix</a>.</p>
+          <p>The production report gives the merged area, machine overlap, hours spent inside the polygons and productivity per hectare, with tables by machine, by operator and by block. Harvester head volumes are added block by block when the machine provides them.</p>
+        </div>
+        <div>
+          <div class="vl-report" role="img" aria-label="Preview of a VigieLogix production report: merged area, overlap, productivity and a table by machine">
+            <div class="vl-report__head"><strong>Production report</strong><span>Job site 118 · October 1 to 12</span></div>
+            <div class="sl-kpis">
+              <div class="sl-kpi"><span>Merged area</span><strong>42.6 ha</strong></div>
+              <div class="sl-kpi"><span>Overlap</span><strong>1.8 ha</strong></div>
+              <div class="sl-kpi"><span>Productivity</span><strong>0.36 ha/h</strong></div>
+            </div>
+            <table class="sl-table">
+              <thead><tr><th>Machine</th><th class="num">Area</th><th class="num">Hours</th><th class="num">ha/h</th></tr></thead>
+              <tbody>
+                <tr><td>Harvester 12</td><td class="num">27.9 ha</td><td class="num">71 h</td><td class="num">0.39</td></tr>
+                <tr><td>Harvester 15</td><td class="num">16.5 ha</td><td class="num">47 h</td><td class="num">0.35</td></tr>
+                <tr class="vl-total"><td>Merged</td><td class="num">42.6 ha</td><td class="num">118 h</td><td class="num">0.36</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="sl-caption">Production report preview (sample data)</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ROLES ===== -->
+  <section class="section section--gray">
+    <div class="container">
+      <div class="section-heading fade-up">
+        <h2>Everyone sees what concerns them</h2>
+        <p>Each account has a role, and each role sees only the job sites in its scope.</p>
+      </div>
+      <div class="columns columns--3">
+        <div class="card fade-up">
+          <h3 class="card__title">The contractor</h3>
+          <p>Sees and manages everything about their job sites: files, employees, equipment, tracks, production and reports.</p>
+        </div>
+        <div class="card fade-up">
+          <h3 class="card__title">The job provider</h3>
+          <p>Sees the map and the job sites it is listed on, and manages its organization's accounts. With control access, it also sees production, but never the contractor's expenses or personal data.</p>
+        </div>
+        <div class="card fade-up">
+          <h3 class="card__title">Viewers and visitors</h3>
+          <p>A viewer consults the job sites assigned to them without changing anything. A visitor sees only the map of those sites, without machine tracks.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== HOW IT WORKS ===== -->
+  <section class="section">
+    <div class="container">
+      <div class="section-heading fade-up">
+        <h2>How it works</h2>
+      </div>
+      <div class="columns columns--3 sl-steps">
+        <div class="card fade-up">
+          <h3 class="card__title">In the field</h3>
+          <p>ForestLogix tablets and MobileLogix phones record GPS tracks and entries, even far from any network.</p>
+        </div>
+        <div class="card fade-up">
+          <h3 class="card__title">Sync</h3>
+          <p>As soon as the device is back in coverage, its data syncs to the cloud on its own.</p>
+        </div>
+        <div class="card fade-up">
+          <h3 class="card__title">At the office</h3>
+          <p>VigieLogix displays the data, calculates production and prepares the reports. Job sites created at the office go back to the tablets, with their offline base maps.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FAQ ===== -->
+  <section class="section section--gray">
+    <div class="container" style="max-width: 860px;">
+      <div class="section-heading fade-up">
+        <h2>Frequently asked questions</h2>
+      </div>
+      <div class="sl-faq fade-up">
+        <details>
+          <summary>Do we need to install software?</summary>
+          <p>No. VigieLogix opens in a recent browser (Chrome, Edge, Safari or Firefox), on a computer or a tablet. We host it and keep it up to date.</p>
+        </details>
+        <details>
+          <summary>Does my job provider see all my job sites?</summary>
+          <p>No. The Job provider field on each job site decides who sees it. A job provider sees only the job sites it is listed on, never your expenses or your employee files.</p>
+        </details>
+        <details>
+          <summary>Where do the GPS tracks come from?</summary>
+          <p>From the ForestLogix tablets and MobileLogix phones used in the machines. VigieLogix never creates or edits a track: it shows what the field sent. A track recorded on the wrong job site can still be transferred to the right one.</p>
+        </details>
+        <details>
+          <summary>Does VigieLogix work in Ontario?</summary>
+          <p>Yes. Ontario public layers and the province's LiDAR terrain are available, just as for Quebec, and the interface is in English and French.</p>
+        </details>
+        <details>
+          <summary>Who helps us when we need it?</summary>
+          <p>The user guide is built into the portal, and the Report button sends a problem or a suggestion straight to our team. Support is available in English and French.</p>
+        </details>
+      </div>
+      <p class="sl-links fade-up" style="text-align:center;">
+        <a href="https://vigielogix.galogix.com/" target="_blank" rel="noopener">Already a customer? Open VigieLogix</a>
+      </p>
+    </div>
+  </section>
+
+  <!-- ===== CTA ===== -->
+  <section class="cta">
+    <div class="container fade-up">
+      <h2>See your job sites differently</h2>
+      <p>An online demo of VigieLogix: the map, the production polygon and the reports.</p>
+      <a href="contact.html" class="btn btn--white">Contact us</a>
+      <a href="contact.html#demo" class="btn btn--hero">Request a demo</a>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <h4>G.A. Logix Software</h4>
+          <p>Specialists in software design for forestry professionals. We develop innovative solutions for forestry data collection and management.</p>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <p>100 Route 165 South<br>Plessisville, Quebec<br>G6L 2Y2</p>
+          <p><a href="/en/contact.html">Contact us</a></p>
+          <p><a href="tel:8192522000">819-252-2000</a></p>
+        </div>
+        <div>
+          <h4>Follow Us</h4>
+          <div class="social">
+            <a href="https://www.facebook.com/GALogix" target="_blank" aria-label="Facebook">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+            </a>
+            <a href="https://www.linkedin.com/company/galogix" target="_blank" aria-label="LinkedIn">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+            </a>
+            <a href="https://www.youtube.com/@GALogix" target="_blank" aria-label="YouTube">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 00-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 00.502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 002.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 002.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        &copy; <span data-annee>2026</span> G.A. Logix Software inc. All rights reserved. &nbsp;|&nbsp; <a href="/en/privacy-policy.html">Privacy Policy</a> &nbsp;|&nbsp; <a href="#" onclick="if(window.galogixOpenCookieSettings)window.galogixOpenCookieSettings();return false;">Manage my cookies</a>
+      </div>
+    </div>
+  </footer>
+  <!-- ===== SCRIPTS ===== -->
+  <script>
+    // Mobile menu toggle
+    document.getElementById('hamburger').addEventListener('click', function () {
+      document.getElementById('nav').classList.toggle('nav--open');
+      // Close all open dropdowns when closing the menu
+      if (!document.getElementById('nav').classList.contains('nav--open')) {
+        document.querySelectorAll('.nav__dropdown--open').forEach(function(d) {
+          d.classList.remove('nav__dropdown--open');
+        });
+        document.querySelectorAll('.nav__link--expanded').forEach(function(l) {
+          l.classList.remove('nav__link--expanded');
+        });
+      }
+    });
+
+    // Mobile dropdown toggle
+    (function() {
+      var isMobile = function() { return window.matchMedia('(max-width: 75em)').matches; };
+      document.querySelectorAll('.nav__item').forEach(function(item) {
+        var dropdown = item.querySelector('.nav__dropdown');
+        if (!dropdown) return;
+        var link = item.querySelector('.nav__link');
+        link.addEventListener('click', function(e) {
+          if (!isMobile()) return;
+          if (!dropdown.classList.contains('nav__dropdown--open')) {
+            // Close other open dropdowns
+            document.querySelectorAll('.nav__dropdown--open').forEach(function(d) {
+              d.classList.remove('nav__dropdown--open');
+            });
+            document.querySelectorAll('.nav__link--expanded').forEach(function(l) {
+              l.classList.remove('nav__link--expanded');
+            });
+            // Open this dropdown
+            dropdown.classList.add('nav__dropdown--open');
+            link.classList.add('nav__link--expanded');
+            e.preventDefault();
+          }
+        });
+      });
+    })();
+
+    // Header scroll effect
+    window.addEventListener('scroll', function() {
+      document.getElementById('header').classList.toggle('header--scrolled', window.scrollY > 50);
+    });
+
+    // Scroll fade-in animation
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+        }
+      });
+    }, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
+
+    document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
+  </script>
+
+</body>
+</html>

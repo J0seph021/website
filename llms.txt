@@ -5,10 +5,11 @@
 ## Products
 
 - **ForestLogix**: Comprehensive forestry operations management platform available on Windows desktop, Windows tablet, Android, and iPhone. Features include GPS tracking, mapping with LiDAR/MbTiles, worksite management, fleet management, timesheet tracking, fuel management, delivery tracking, and real-time cloud synchronization.
-- **MobileLogix**: Mobile field application for Android with AI-powered forestry chatbot, voice reading, automatic report generation, GPS Bluetooth SPP, Material Design 3 interface, and multi-company management.
-- **SyncLogix**: Real-time data synchronization engine between field devices and office, supporting cloud sync and offline Bluetooth sync.
+- **MobileLogix**: Mobile field application for Android and iPhone/iPad with AI-powered forestry chatbot, voice reading, automatic report generation, GPS Bluetooth SPP, Material Design 3 interface, and multi-company management.
+- **SyncLogix**: Harvester production data software: reads the production of harvester heads directly from the machine's onboard database or from StanForD 2010 (.hpr, .mom, .hqc...) and StanForD Classic (.prd, .pri, .stm) files, covering any StanForD 2010 compliant harvester. Production dashboard with volumes, species, products, head calibration, alerts and a stem map, available in ForestLogix. https://www.galogix.ca/en/synclogix.html
 - **TrackLogix**: Reforestation tracking application using connected smartwatches to automatically collect GPS data from tree planters, generating instant production reports without paperwork.
-- **SIGLogix**: GIS integration tool for ArcMap/ArcGIS Pro with WFS publishing, symbology support (QGIS .qml, ArcMap .lyr, ArcGIS Pro .lyrx), and MbTiles creation.
+- **SIGLogix**: GIS extensions for QGIS, ArcGIS Pro and ArcMap with WFS publishing, symbology support (QGIS .qml, ArcMap .lyr, ArcGIS Pro .lyrx), and MbTiles creation.
+- **VigieLogix**: Web portal for forestry job site tracking, shared between the contractor and their job providers: machine GPS tracks on the job site map (Quebec and Ontario public layers, LiDAR terrain, SHP/GeoJSON/KML import), production polygon calculated from GPS tracks, Sentinel-2 satellite progress imagery, job site reports and an AI assistant (text and voice), in English and French, with role-based access. https://www.galogix.ca/en/vigielogix.html
 - **ScierieLogix / LumberLogix**: Web-based management software for hardwood sawmills (ScierieLogix in French, LumberLogix in English): log purchasing and scaling, sawing runs, kiln drying with HT-KD traceability, bundle inventory, sales, shipping and invoicing in CAD or USD, with offline yard apps for Android and iPhone. https://www.galogix.ca/en/lumberlogix.html
 
 ## Services
