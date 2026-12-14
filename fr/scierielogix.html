@@ -54,6 +54,19 @@
     }
   }
   </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "VideoObject",
+    "name": "ScierieLogix en action",
+    "description": "Présentation de ScierieLogix, logiciel de gestion de scierie de bois franc : mesurage des billots, tally des paquets hors ligne, inventaire, expédition et facturation, de la bille à la facture sans ressaisie.",
+    "thumbnailUrl": "https://www.galogix.ca/fr/images/scierielogix-demo.webp",
+    "contentUrl": "https://www.galogix.ca/fr/images/scierielogix-demo.mp4",
+    "uploadDate": "2026-12-14",
+    "duration": "PT1M43S",
+    "inLanguage": "fr-CA"
+  }
+  </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Text&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -143,6 +156,9 @@
     /* Vidéo : prête à recevoir la vidéo de présentation */
     .sl-video { position: relative; width: 100%; max-width: 960px; margin: 0 auto; aspect-ratio: 16 / 9; border-radius: 12px; overflow: hidden; box-shadow: var(--shadow-lg); background: #14241A; }
     .sl-video iframe, .sl-video video { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+    .sl-video-band { background: #2B2118; }
+    .sl-video-band .section-heading h2 { color: #fff; }
+    .sl-video-band .section-heading p { color: rgba(255,255,255,.8); }
 
     @media (max-width: 48em) {
       .sl-kpis { grid-template-columns: 1fr 1fr 1fr; }
@@ -221,7 +237,7 @@
         <div class="feature__text">
           <h2>Une même information suit le bois</h2>
           <p>Dans une scierie, la même donnée est souvent écrite trois fois : sur le relevé de la cour, dans le fichier de l'inventaire, puis sur la facture. ScierieLogix relie le terrain, l'inventaire et la facturation pour qu'elle ne soit saisie qu'une fois.</p>
-          <p>Le billot cubé au gate, le paquet mesuré à la sortie du sciage, la charge du séchoir, la commande et le camion : chaque paquet garde son histoire. Le bureau reprend ces mêmes données pour ses documents de vente, sa facturation et le suivi de sa rentabilité.</p>
+          <p>Le billot mesuré à la réception, le tally du paquet à la sortie du sciage, la charge du séchoir, la commande et le camion : chaque paquet garde son histoire. Le bureau reprend ces mêmes données pour ses documents de vente, sa facturation et le suivi de sa rentabilité.</p>
           <ul class="sl-tags">
             <li>Usagers illimités</li>
             <li>Français et anglais</li>
@@ -258,23 +274,21 @@
     </div>
   </section>
 
-  <!-- ===== VIDÉO DE PRÉSENTATION =====
-       À activer quand la vidéo est publiée : retirer les marques de commentaire de la section ci-dessous
-       et remplacer ID_VIDEO par l'identifiant YouTube (la partie après « v= » dans l'adresse de la vidéo).
-       Pour un fichier vidéo hébergé sur le site, remplacer l'iframe par :
-       <video controls preload="metadata" poster="images/scierielogix-video.webp"><source src="images/scierielogix.mp4" type="video/mp4"></video>
-  <section class="section section--gray" id="video">
+  <!-- ===== VIDÉO DE PRÉSENTATION ===== -->
+  <section class="section sl-video-band" id="video">
     <div class="container">
       <div class="section-heading fade-up">
         <h2>ScierieLogix en action</h2>
-        <p>Suivez un paquet du terrain à la facture.</p>
+        <p>Suivez un paquet du terrain à la facture, en moins de deux minutes.</p>
       </div>
       <div class="sl-video fade-up">
-        <iframe src="https://www.youtube-nocookie.com/embed/ID_VIDEO?rel=0" title="Présentation de ScierieLogix" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        <video controls playsinline preload="metadata" poster="images/scierielogix-demo.webp" aria-label="Vidéo de présentation de ScierieLogix">
+          <source src="images/scierielogix-demo.mp4" type="video/mp4">
+          <a href="images/scierielogix-demo.mp4">Voir la vidéo de présentation de ScierieLogix</a>
+        </video>
       </div>
     </div>
   </section>
-  ===== FIN VIDÉO ===== -->
 
   <!-- ===== DU BILLOT À LA FACTURE ===== -->
   <section class="section section--gray">
@@ -286,7 +300,7 @@
       <div class="columns columns--3 sl-steps">
         <div class="card fade-up">
           <h3 class="card__title">Achats de billots</h3>
-          <p>Recevez et cubez les billots, appliquez vos listes de prix, puis retrouvez les paiements, les commissions et les relevés de chaque fournisseur dans le même dossier.</p>
+          <p>Recevez et mesurez les billots, appliquez vos listes de prix, puis retrouvez les paiements, les commissions et les relevés de chaque fournisseur dans le même dossier.</p>
         </div>
         <div class="card fade-up">
           <h3 class="card__title">Sciage</h3>
@@ -320,14 +334,14 @@
           <h2>Sur le terrain, même sans réseau</h2>
           <p>Vos équipes saisissent là où se trouve le bois, sur téléphone ou tablette Android ou iPhone. Quand le réseau manque dans la cour, la saisie reste sur l'appareil et se synchronise au retour du signal, sans créer de doublon.</p>
           <ul class="sl-apps">
-            <li><strong>Log Scaler</strong>Billots reçus au gate : photos, position GPS et cubage bille par bille.</li>
+            <li><strong>Log Scaler</strong>Billots mesurés à la réception, bille par bille, avec photos et position GPS.</li>
             <li><strong>End Tally</strong>Tally des paquets finis, PMP calculé à mesure.</li>
             <li><strong>Chargement du séchoir</strong>Paquets scannés à l'entrée du séchoir.</li>
             <li><strong>Reclassement</strong>Paquets sources scannés, nouveaux paquets mesurés.</li>
             <li><strong>Mise en rangée</strong>Chaque paquet à sa rangée d'entrepôt.</li>
             <li><strong>Préparation et expédition</strong>Paquets d'une commande scannés, camion chargé en vérifiant le bon.</li>
           </ul>
-          <p>Douchette Bluetooth, caméra du téléphone ou clavier : chaque équipe choisit. Les étiquettes de paquets s'impriment directement sur les imprimantes de la cour.</p>
+          <p>Lecteur de codes-barres Bluetooth, caméra du téléphone ou clavier : chaque équipe choisit. Les étiquettes de paquets s'impriment directement sur les imprimantes de la cour.</p>
         </div>
         <div>
           <div class="sl-phone" role="img" aria-label="Aperçu de l'application End Tally, tally des paquets hors ligne, avec le nombre de pièces par largeur et le total en PMP">
@@ -445,7 +459,7 @@
         </div>
         <div class="card fade-up">
           <h3 class="card__title">Tarif adapté à votre activité</h3>
-          <p>Aucun frais par usager : toute l'équipe, du gate au bureau, travaille dans ScierieLogix. Applications terrain, mises à jour et soutien en français inclus. Soumission sur demande.</p>
+          <p>Aucun frais par usager : toute l'équipe, de la réception au bureau, travaille dans ScierieLogix. Applications terrain, mises à jour et soutien en français et en anglais inclus. Soumission sur demande.</p>
         </div>
       </div>
     </div>
@@ -464,7 +478,7 @@
         </details>
         <details>
           <summary>Quel matériel faut-il?</summary>
-          <p>Un ordinateur avec un navigateur Web pour le bureau, et des téléphones ou tablettes récents, Android ou iPhone, pour la cour. Une douchette Bluetooth et une imprimante d'étiquettes sont utiles, mais pas obligatoires.</p>
+          <p>Un ordinateur avec un navigateur Web pour le bureau, et des téléphones ou tablettes récents, Android ou iPhone, pour la cour. Un lecteur de codes-barres Bluetooth et une imprimante d'étiquettes sont utiles, mais pas obligatoires.</p>
         </details>
         <details>
           <summary>Faut-il installer un logiciel sur nos ordinateurs?</summary>
@@ -476,7 +490,7 @@
         </details>
       </div>
       <p class="sl-links fade-up" style="text-align:center;">
-        <a href="https://scierielogix.galogix.com/decouvrir/documents/scierielogix-fr.pdf" target="_blank" rel="noopener">Télécharger le dépliant (PDF)</a>
+        <a href="documents/scierielogix-fr.pdf" target="_blank" rel="noopener">Télécharger le dépliant (PDF)</a>
         &nbsp;·&nbsp;
         <a href="https://scierielogix.galogix.com/" target="_blank" rel="noopener">Déjà client? Ouvrir ScierieLogix</a>
       </p>
