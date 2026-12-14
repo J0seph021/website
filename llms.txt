@@ -9,6 +9,7 @@
 - **SyncLogix**: Real-time data synchronization engine between field devices and office, supporting cloud sync and offline Bluetooth sync.
 - **TrackLogix**: Reforestation tracking application using connected smartwatches to automatically collect GPS data from tree planters, generating instant production reports without paperwork.
 - **SIGLogix**: GIS integration tool for ArcMap/ArcGIS Pro with WFS publishing, symbology support (QGIS .qml, ArcMap .lyr, ArcGIS Pro .lyrx), and MbTiles creation.
+- **ScierieLogix / LumberLogix**: Web-based management software for hardwood sawmills (ScierieLogix in French, LumberLogix in English): log purchasing and scaling, sawing runs, kiln drying with HT-KD traceability, bundle inventory, sales, shipping and invoicing in CAD or USD, with offline yard apps for Android and iPhone. https://www.galogix.ca/en/lumberlogix.html
 
 ## Services
 

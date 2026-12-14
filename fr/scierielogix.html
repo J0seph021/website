@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+<html lang="fr-CA">
+<head>
+<script src="/js/consent.js" defer></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ScierieLogix : logiciel de gestion de scierie de bois franc | G.A. Logix</title>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  <link rel="icon" type="image/png" sizes="96x96" href="../favicon-96x96.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png">
+  <link rel="manifest" href="../site.webmanifest">
+  <meta name="description" content="ScierieLogix gère votre scierie de bois franc, de la bille à la facture : achats de billots, sciage, séchage, inventaire de paquets, ventes, expéditions et facturation, avec des applications terrain qui fonctionnent sans réseau.">
+  <meta property="og:title" content="ScierieLogix : logiciel de gestion de scierie de bois franc | G.A. Logix">
+  <meta property="og:description" content="De la bille à la facture, sans ressaisie. Achats de billots, sciage, séchage, inventaire, ventes et facturation dans un seul logiciel, avec des applications terrain hors ligne.">
+  <meta property="og:image" content="https://www.galogix.ca/images/og-galogix.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:url" content="https://www.galogix.ca/fr/scierielogix.html">
+  <link rel="preload" as="image" href="images/hero-forest.webp" fetchpriority="high">
+  <link rel="canonical" href="https://www.galogix.ca/fr/scierielogix.html">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_CA">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="alternate" hreflang="fr" href="https://www.galogix.ca/fr/scierielogix.html">
+  <link rel="alternate" hreflang="en" href="https://www.galogix.ca/en/lumberlogix.html">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "ScierieLogix",
+    "alternateName": "LumberLogix",
+    "applicationCategory": "BusinessApplication",
+    "operatingSystem": "Web, Android, iOS",
+    "description": "Logiciel de gestion pour scieries de bois franc : achats de billots, sciage, séchage, inventaire de paquets, ventes, expéditions et facturation, avec applications terrain hors ligne.",
+    "url": "https://www.galogix.ca/fr/scierielogix.html",
+    "inLanguage": ["fr-CA", "en-CA"],
+    "offers": {
+      "@type": "Offer",
+      "availability": "https://schema.org/InStock"
+    },
+    "author": {
+      "@type": "Organization",
+      "name": "G.A. Logix Logiciels inc.",
+      "url": "https://www.galogix.ca",
+      "telephone": "+1-819-252-2000",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "100 Route 165 Sud",
+        "addressLocality": "Plessisville",
+        "addressRegion": "QC",
+        "postalCode": "G6L 2Y2",
+        "addressCountry": "CA"
+      }
+    }
+  }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Text&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Accueil",
+        "item": "https://www.galogix.ca/fr/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Solutions",
+        "item": "https://www.galogix.ca/fr/solutions.html"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "ScierieLogix",
+        "item": "https://www.galogix.ca/fr/scierielogix.html"
+      }
+    ]
+  }
+  </script>
+  <style>
+    /* ===== ScierieLogix : aperçus d'écran et éléments propres à cette page ===== */
+    .sl-tags { display: flex; flex-wrap: wrap; gap: .5rem; margin: 1.25rem 0 0; }
+    .sl-tags li { background: #F3EDE3; color: #6B4423; border: 1px solid #E5DDD0; border-radius: 999px; padding: .3rem .85rem; font-size: .9rem; font-weight: 600; }
+    .sl-links { margin-top: 1.25rem; font-size: .95rem; }
+    .sl-links a { font-weight: 600; }
+
+    .sl-app { background: #fff; border: 1px solid #E5DDD0; border-radius: 12px; box-shadow: var(--shadow-lg); overflow: hidden; font-size: .85rem; color: #2B2118; line-height: 1.4; }
+    .sl-app__bar { display: flex; align-items: center; gap: 1rem; background: #6B4423; color: #fff; padding: .6rem 1rem; flex-wrap: wrap; }
+    .sl-app__brand { font-weight: 700; letter-spacing: .01em; }
+    .sl-app__tabs { display: flex; gap: .85rem; font-size: .8rem; color: rgba(255,255,255,.75); flex-wrap: wrap; }
+    .sl-app__tabs .is-on { color: #fff; border-bottom: 2px solid #D4A574; }
+    .sl-app__body { padding: 1rem; background: #FAF7F2; }
+    .sl-kpis { display: grid; grid-template-columns: repeat(3, 1fr); gap: .6rem; margin-bottom: .9rem; }
+    .sl-kpi { background: #fff; border: 1px solid #E5DDD0; border-radius: 8px; padding: .55rem .7rem; }
+    .sl-kpi span { display: block; font-size: .72rem; color: #6E5A47; }
+    .sl-kpi strong { font-size: 1.15rem; color: #2B2118; }
+    .sl-table { width: 100%; border-collapse: collapse; background: #fff; border: 1px solid #E5DDD0; border-radius: 8px; overflow: hidden; }
+    .sl-table th { text-align: left; font-size: .72rem; text-transform: uppercase; letter-spacing: .04em; color: #6E5A47; background: #F3EDE3; padding: .45rem .6rem; }
+    .sl-table td { padding: .45rem .6rem; border-top: 1px solid #EFE8DC; white-space: nowrap; }
+    .sl-table td.num { text-align: right; font-variant-numeric: tabular-nums; }
+    .sl-st { display: inline-block; font-size: .72rem; font-weight: 600; padding: .1rem .5rem; border-radius: 999px; }
+    .sl-st--ok { background: #E3EEE2; color: #2F5233; }
+    .sl-st--kiln { background: #F6E9D6; color: #B07F3A; }
+    .sl-st--res { background: #E8E4F2; color: #4B3F7A; }
+    .sl-st--out { background: #ECE7E0; color: #6E5A47; }
+    .sl-caption { font-size: .8rem; color: var(--text-muted); text-align: center; margin-top: .6rem; }
+
+    .sl-phone { width: 270px; max-width: 100%; margin: 0 auto; background: #14241A; border-radius: 34px; padding: 12px; box-shadow: var(--shadow-lg); }
+    .sl-phone__screen { background: #fff; border-radius: 24px; overflow: hidden; font-size: .85rem; color: #2B2118; line-height: 1.4; }
+    .sl-phone__top { background: #6B4423; color: #fff; padding: .8rem 1rem .7rem; }
+    .sl-phone__top strong { display: block; font-size: 1rem; }
+    .sl-phone__off { display: inline-block; margin-top: .3rem; font-size: .72rem; background: rgba(255,255,255,.18); border-radius: 999px; padding: .1rem .55rem; }
+    .sl-phone__body { padding: .8rem 1rem 1rem; }
+    .sl-phone__spec { font-size: .78rem; color: #6E5A47; margin-bottom: .6rem; }
+    .sl-tally { width: 100%; border-collapse: collapse; margin-bottom: .7rem; }
+    .sl-tally td { padding: .28rem 0; border-bottom: 1px solid #EFE8DC; }
+    .sl-tally td:last-child { text-align: right; font-weight: 600; font-variant-numeric: tabular-nums; }
+    .sl-phone__sum { display: flex; justify-content: space-between; font-weight: 700; margin-bottom: .8rem; }
+    .sl-phone__btn { display: block; text-align: center; background: #2F5233; color: #fff; border-radius: 10px; padding: .55rem; font-weight: 600; }
+
+    .sl-steps { counter-reset: sl-step; }
+    .sl-steps .card { position: relative; }
+    .sl-steps .card__title { text-align: left; }
+    .sl-steps .card__title::before { counter-increment: sl-step; content: "0" counter(sl-step); display: block; font-family: 'Figtree', sans-serif; font-size: .8rem; font-weight: 700; letter-spacing: .08em; color: #B07F3A; margin-bottom: .25rem; }
+
+    .sl-apps { display: grid; grid-template-columns: repeat(2, 1fr); gap: .75rem 1.5rem; margin: 1.25rem 0; }
+    .sl-apps li { font-size: .98rem; }
+    .sl-apps strong { display: block; color: var(--text-dark); }
+
+    .sl-quote { background: #fff; border-left: 4px solid #B07F3A; border-radius: 8px; padding: .6rem 1rem; margin-bottom: .6rem; box-shadow: var(--shadow-sm); font-style: italic; color: var(--text-dark); }
+
+    .sl-faq details { background: #fff; border: 1px solid #e5e7eb; border-radius: 10px; padding: 1rem 1.25rem; margin-bottom: .75rem; }
+    .sl-faq summary { cursor: pointer; font-weight: 600; color: var(--text-dark); }
+    .sl-faq details p { margin: .75rem 0 0; }
+
+    /* Vidéo : prête à recevoir la vidéo de présentation */
+    .sl-video { position: relative; width: 100%; max-width: 960px; margin: 0 auto; aspect-ratio: 16 / 9; border-radius: 12px; overflow: hidden; box-shadow: var(--shadow-lg); background: #14241A; }
+    .sl-video iframe, .sl-video video { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+
+    @media (max-width: 48em) {
+      .sl-kpis { grid-template-columns: 1fr 1fr 1fr; }
+      .sl-table th:nth-child(2), .sl-table td:nth-child(2) { white-space: normal; }
+      .sl-apps { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="header" id="header">
+    <div class="container">
+      <a href="index.html" class="logo"><img src="images/logo-ga.webp" alt="G.A. Logix" width="568" height="262">G.A. Logix Logiciels</a>
+      <nav class="nav" id="nav">
+        <li class="nav__item">
+          <a href="index.html" class="nav__link">Accueil</a>
+        </li>
+        <li class="nav__item">
+          <a href="a-propos.html" class="nav__link">À propos de nous &#9662;</a>
+          <div class="nav__dropdown">
+            <a href="membres.html">Membres fondateurs</a>
+          </div>
+        </li>
+        <li class="nav__item">
+          <a href="#" class="nav__link nav__link--active">Solutions &#9662;</a>
+          <div class="nav__dropdown">
+            <a href="forestlogix.html">ForestLogix</a>
+            <a href="mobilelogix.html">MobileLogix</a>
+            <a href="synclogix.html">SyncLogix</a>
+            <a href="tracklogix.html">TrackLogix</a>
+            <a href="siglogix.html">SIGLogix</a>
+          </div>
+        </li>
+        <li class="nav__item">
+          <a href="#" class="nav__link">Produits & Services &#9662;</a>
+          <div class="nav__dropdown">
+            <a href="produits.html">Nos produits</a>
+            <a href="developpement.html">Développement personnalisé</a>
+          </div>
+        </li>
+        <li class="nav__item">
+          <a href="portfolio.html" class="nav__link">Portfolio</a>
+        </li>
+        <li class="nav__item">
+          <a href="actualites.html" class="nav__link">Actualités</a>
+        </li>
+        <li class="nav__item">
+          <a href="contact.html" class="nav__link">Nous joindre</a>
+        </li>
+        <li class="nav__item"><a href="https://espace.galogix.ca/connexion" class="nav__link nav__link--portal">Espace client</a></li>
+        <li class="nav__item nav__item--lang">
+          <a href="../en/lumberlogix.html" class="nav__link nav__link--lang" onclick="localStorage.setItem('galogix-lang','en')">EN</a>
+        </li>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero hero--large">
+    <div class="hero__bg" style="background-image: url('images/hero-forest.webp');"></div>
+    <div class="hero__content">
+      <h1>ScierieLogix</h1>
+      <p>La gestion de votre scierie de bois franc, de la bille à la facture, sans ressaisie</p>
+      <a href="contact.html#demo" class="btn btn--hero">Demander une démo</a>
+    </div>
+  </section>
+
+  <!-- ===== INTRODUCTION ===== -->
+  <section class="section">
+    <div class="container">
+      <div class="feature fade-up">
+        <div class="feature__text">
+          <h2>Une même information suit le bois</h2>
+          <p>Dans une scierie, la même donnée est souvent écrite trois fois : sur le relevé de la cour, dans le fichier de l'inventaire, puis sur la facture. ScierieLogix relie le terrain, l'inventaire et la facturation pour qu'elle ne soit saisie qu'une fois.</p>
+          <p>Le billot cubé au gate, le paquet mesuré à la sortie du sciage, la charge du séchoir, la commande et le camion : chaque paquet garde son histoire. Le bureau reprend ces mêmes données pour ses documents de vente, sa facturation et le suivi de sa rentabilité.</p>
+          <ul class="sl-tags">
+            <li>Usagers illimités</li>
+            <li>Français et anglais</li>
+            <li>Applications terrain incluses</li>
+          </ul>
+        </div>
+        <div>
+          <div class="sl-app" role="img" aria-label="Aperçu de l'écran Inventaire de ScierieLogix : paquets en cour, PMP disponibles, paquets au séchoir et liste des paquets avec essence, épaisseur, grade et statut">
+            <div class="sl-app__bar">
+              <span class="sl-app__brand">ScierieLogix</span>
+              <span class="sl-app__tabs"><span>Billots</span><span>Production</span><span class="is-on">Inventaire</span><span>Ventes</span><span>Expéditions</span></span>
+            </div>
+            <div class="sl-app__body">
+              <div class="sl-kpis">
+                <div class="sl-kpi"><span>Paquets en cour</span><strong>412</strong></div>
+                <div class="sl-kpi"><span>PMP disponibles</span><strong>186&nbsp;420</strong></div>
+                <div class="sl-kpi"><span>Au séchoir</span><strong>38</strong></div>
+              </div>
+              <table class="sl-table">
+                <thead><tr><th>Paquet</th><th>Spécification</th><th>PMP</th><th>Statut</th></tr></thead>
+                <tbody>
+                  <tr><td>24-0512</td><td>Érable dur · 4/4 · FAS · 10 pi</td><td class="num">317</td><td><span class="sl-st sl-st--ok">Disponible</span></td></tr>
+                  <tr><td>24-0513</td><td>Chêne rouge · 5/4 · #1C · 8 pi</td><td class="num">403</td><td><span class="sl-st sl-st--kiln">Au séchoir</span></td></tr>
+                  <tr><td>24-0514</td><td>Merisier · 4/4 · Sel · 12 pi</td><td class="num">286</td><td><span class="sl-st sl-st--res">Réservé</span></td></tr>
+                  <tr><td>24-0515</td><td>Frêne blanc · 8/4 · FAS · 10 pi</td><td class="num">744</td><td><span class="sl-st sl-st--ok">Disponible</span></td></tr>
+                  <tr><td>24-0516</td><td>Cerisier · 4/4 · F1F · 9 pi</td><td class="num">198</td><td><span class="sl-st sl-st--out">Expédié</span></td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+          <p class="sl-caption">Aperçu de l'écran Inventaire (données d'exemple)</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== VIDÉO DE PRÉSENTATION =====
+       À activer quand la vidéo est publiée : retirer les marques de commentaire de la section ci-dessous
+       et remplacer ID_VIDEO par l'identifiant YouTube (la partie après « v= » dans l'adresse de la vidéo).
+       Pour un fichier vidéo hébergé sur le site, remplacer l'iframe par :
+       <video controls preload="metadata" poster="images/scierielogix-video.webp"><source src="images/scierielogix.mp4" type="video/mp4"></video>
+  <section class="section section--gray" id="video">
+    <div class="container">
+      <div class="section-heading fade-up">
+        <h2>ScierieLogix en action</h2>
+        <p>Suivez un paquet du terrain à la facture.</p>
+      </div>
+      <div class="sl-video fade-up">
+        <iframe src="https://www.youtube-nocookie.com/embed/ID_VIDEO?rel=0" title="Présentation de ScierieLogix" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+      </div>
+    </div>
+  </section>
+  ===== FIN VIDÉO ===== -->
+
+  <!-- ===== DU BILLOT À LA FACTURE ===== -->
+  <section class="section section--gray">
+    <div class="container">
+      <div class="section-heading fade-up">
+        <h2>Du billot à la facture</h2>
+        <p>Un seul logiciel couvre toute la scierie. Chaque étape fait avancer la suivante.</p>
+      </div>
+      <div class="columns columns--3 sl-steps">
+        <div class="card fade-up">
+          <h3 class="card__title">Achats de billots</h3>
+          <p>Recevez et cubez les billots, appliquez vos listes de prix, puis retrouvez les paiements, les commissions et les relevés de chaque fournisseur dans le même dossier.</p>
+        </div>
+        <div class="card fade-up">
+          <h3 class="card__title">Sciage</h3>
+          <p>Suivez les paquets produits par chaque roule et leur coût, pour voir où se crée la valeur et quelles roules rapportent vraiment.</p>
+        </div>
+        <div class="card fade-up">
+          <h3 class="card__title">Séchage</h3>
+          <p>Retrouvez les charges de séchoir, les paquets qu'elles contiennent et la traçabilité HT-KD, jusqu'au reclassement après séchage.</p>
+        </div>
+        <div class="card fade-up">
+          <h3 class="card__title">Inventaire</h3>
+          <p>Voyez les paquets disponibles, réservés ou au séchoir, avec leur emplacement dans la cour, leur tally et leur valeur. Les essences et les grades NHLA de référence sont déjà en place.</p>
+        </div>
+        <div class="card fade-up">
+          <h3 class="card__title">Ventes et expéditions</h3>
+          <p>Passez de la commande à la préparation, puis au chargement du camion au scanner, en gardant le lien entre chaque paquet et sa vente.</p>
+        </div>
+        <div class="card fade-up">
+          <h3 class="card__title">Facturation</h3>
+          <p>Reprenez les données de vente pour les factures en dollars canadiens ou américains, suivez les paiements et transférez le tout à votre comptabilité.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SUR LE TERRAIN ===== -->
+  <section class="section">
+    <div class="container">
+      <div class="feature feature--reverse fade-up">
+        <div class="feature__text">
+          <h2>Sur le terrain, même sans réseau</h2>
+          <p>Vos équipes saisissent là où se trouve le bois, sur téléphone ou tablette Android ou iPhone. Quand le réseau manque dans la cour, la saisie reste sur l'appareil et se synchronise au retour du signal, sans créer de doublon.</p>
+          <ul class="sl-apps">
+            <li><strong>Log Scaler</strong>Billots reçus au gate : photos, position GPS et cubage bille par bille.</li>
+            <li><strong>End Tally</strong>Tally des paquets finis, PMP calculé à mesure.</li>
+            <li><strong>Chargement du séchoir</strong>Paquets scannés à l'entrée du séchoir.</li>
+            <li><strong>Reclassement</strong>Paquets sources scannés, nouveaux paquets mesurés.</li>
+            <li><strong>Mise en rangée</strong>Chaque paquet à sa rangée d'entrepôt.</li>
+            <li><strong>Préparation et expédition</strong>Paquets d'une commande scannés, camion chargé en vérifiant le bon.</li>
+          </ul>
+          <p>Douchette Bluetooth, caméra du téléphone ou clavier : chaque équipe choisit. Les étiquettes de paquets s'impriment directement sur les imprimantes de la cour.</p>
+        </div>
+        <div>
+          <div class="sl-phone" role="img" aria-label="Aperçu de l'application End Tally, tally des paquets hors ligne, avec le nombre de pièces par largeur et le total en PMP">
+            <div class="sl-phone__screen">
+              <div class="sl-phone__top">
+                <strong>End Tally</strong>
+                <span class="sl-phone__off">Hors ligne · 2 en attente</span>
+              </div>
+              <div class="sl-phone__body">
+                <strong>Paquet 24-0518</strong>
+                <div class="sl-phone__spec">Érable dur · 4/4 · FAS · 10 pi</div>
+                <table class="sl-tally">
+                  <tr><td>6 po</td><td>12</td></tr>
+                  <tr><td>7 po</td><td>15</td></tr>
+                  <tr><td>8 po</td><td>10</td></tr>
+                  <tr><td>9 po</td><td>8</td></tr>
+                  <tr><td>10 po</td><td>5</td></tr>
+                </table>
+                <div class="sl-phone__sum"><span>50 pièces</span><span>316 PMP</span></div>
+                <span class="sl-phone__btn">Fermer le paquet</span>
+              </div>
+            </div>
+          </div>
+          <p class="sl-caption">Aperçu de l'application terrain (données d'exemple)</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ADMINISTRATION ===== -->
+  <section class="section section--gray">
+    <div class="container">
+      <div class="section-heading fade-up">
+        <h2>Moins de paperasse au bureau</h2>
+        <p>Quand la cour et le bureau travaillent avec les mêmes données, on passe moins de temps à recopier, à chercher et à rapprocher les chiffres.</p>
+      </div>
+      <div class="columns columns--3">
+        <div class="card fade-up">
+          <h3 class="card__title">Saisi une fois, réutilisé partout</h3>
+          <p>Les données recueillies dans la cour suivent les paquets dans l'inventaire, les bons d'expédition et les factures. Personne ne reconstruit le dossier à chaque étape.</p>
+        </div>
+        <div class="card fade-up">
+          <h3 class="card__title">Documents envoyés du logiciel</h3>
+          <p>Confirmations, factures, bons, tallies, listes de prix et relevés partent par courriel, de votre propre boîte, ou par texto. Chaque envoi est noté au dossier du contact. Export vers Acomba ou Avantage.</p>
+        </div>
+        <div class="card fade-up">
+          <h3 class="card__title">Votre marge, roule par roule</h3>
+          <p>Le coût de vos paquets, la rentabilité de chaque roule et la marge de chaque vente, transport compris, sont réunis au même endroit.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== IA ===== -->
+  <section class="section">
+    <div class="container">
+      <div class="feature fade-up">
+        <div class="feature__text">
+          <h2>L'IA pour la saisie et l'analyse</h2>
+          <p><strong>Moins de saisie manuelle.</strong> Photographiez un bon de livraison, un relevé de mesurage ou une facture : l'IA en extrait les informations et prépare la saisie. Vous vérifiez avant d'enregistrer.</p>
+          <p><strong>Un assistant qui connaît vos chiffres.</strong> Posez votre question en français et obtenez une réponse tirée de vos propres données : stocks, coûts et ventes.</p>
+        </div>
+        <div>
+          <p class="sl-quote">Quel érable dur 4/4 FAS est disponible?</p>
+          <p class="sl-quote">Quelle est la rentabilité de cette roule?</p>
+          <p class="sl-quote">Quelle marge reste-t-il sur cette vente après le transport?</p>
+          <p class="sl-caption">Exemples de questions à l'assistant</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== EXPORTATION ===== -->
+  <section class="section section--gray">
+    <div class="container">
+      <div class="section-heading fade-up">
+        <h2>Vos documents suivent le bois jusqu'à la frontière</h2>
+        <p>Les informations de vos dossiers d'exportation sont au même endroit que vos paquets, vos ventes et vos expéditions.</p>
+      </div>
+      <div class="columns columns--3">
+        <div class="card fade-up">
+          <h3 class="card__title">Traçabilité HT-KD</h3>
+          <p>Les traitements thermiques sont suivis charge par charge pour vos dossiers de certification.</p>
+        </div>
+        <div class="card fade-up">
+          <h3 class="card__title">Lacey Act</h3>
+          <p>Nom scientifique de l'essence, pays et comté de récolte liés à vos données de vente.</p>
+        </div>
+        <div class="card fade-up">
+          <h3 class="card__title">CAD et USD</h3>
+          <p>Documents de vente dans les deux devises et taux de change suivi pour les voyages de billots qui passent la douane.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== DÉMARRAGE ===== -->
+  <section class="section">
+    <div class="container">
+      <div class="section-heading fade-up">
+        <h2>Changer de logiciel sans tout recommencer</h2>
+      </div>
+      <div class="columns columns--2">
+        <div class="card fade-up">
+          <h3 class="card__title">Vos données reprises</h3>
+          <p>Votre inventaire de paquets, votre historique de ventes et vos listes de fournisseurs et de transporteurs sont repris au démarrage, y compris depuis vos classeurs Excel.</p>
+        </div>
+        <div class="card fade-up">
+          <h3 class="card__title">En français et en anglais</h3>
+          <p>Chaque usager choisit sa langue. En anglais, le logiciel s'appelle LumberLogix. Factures, confirmations, bons d'expédition et tallies sortent en français ou en anglais, au choix.</p>
+        </div>
+        <div class="card fade-up">
+          <h3 class="card__title">Plusieurs compagnies</h3>
+          <p>Un seul compte pour passer d'une compagnie à l'autre, chacune avec ses rôles et sa propre base de données, séparée de celles des autres clients.</p>
+        </div>
+        <div class="card fade-up">
+          <h3 class="card__title">Tarif adapté à votre activité</h3>
+          <p>Aucun frais par usager : toute l'équipe, du gate au bureau, travaille dans ScierieLogix. Applications terrain, mises à jour et soutien en français inclus. Soumission sur demande.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== QUESTIONS FRÉQUENTES ===== -->
+  <section class="section section--gray">
+    <div class="container" style="max-width: 860px;">
+      <div class="section-heading fade-up">
+        <h2>Questions fréquentes</h2>
+      </div>
+      <div class="sl-faq fade-up">
+        <details>
+          <summary>Faut-il du réseau partout dans la cour?</summary>
+          <p>Non. Les applications terrain gardent la saisie sur l'appareil et l'envoient dès que le réseau revient, sans créer de doublon. Une première ouverture connectée suffit pour charger les écrans et vos listes.</p>
+        </details>
+        <details>
+          <summary>Quel matériel faut-il?</summary>
+          <p>Un ordinateur avec un navigateur Web pour le bureau, et des téléphones ou tablettes récents, Android ou iPhone, pour la cour. Une douchette Bluetooth et une imprimante d'étiquettes sont utiles, mais pas obligatoires.</p>
+        </details>
+        <details>
+          <summary>Faut-il installer un logiciel sur nos ordinateurs?</summary>
+          <p>Non. ScierieLogix fonctionne dans le navigateur, et nous l'hébergeons. Seule l'impression d'étiquettes sur les imprimantes de la cour demande un petit agent sur un poste Windows du moulin.</p>
+        </details>
+        <details>
+          <summary>Pour quelles scieries ScierieLogix est-il conçu?</summary>
+          <p>Pour les scieries et les commerces de bois franc qui achètent des billots ou des paquets, scient, sèchent, classent et vendent au Canada comme aux États-Unis. Il a été développé avec une scierie de bois franc du Centre-du-Québec.</p>
+        </details>
+      </div>
+      <p class="sl-links fade-up" style="text-align:center;">
+        <a href="https://scierielogix.galogix.com/decouvrir/documents/scierielogix-fr.pdf" target="_blank" rel="noopener">Télécharger le dépliant (PDF)</a>
+        &nbsp;·&nbsp;
+        <a href="https://scierielogix.galogix.com/" target="_blank" rel="noopener">Déjà client? Ouvrir ScierieLogix</a>
+      </p>
+    </div>
+  </section>
+
+  <!-- ===== CTA ===== -->
+  <section class="cta">
+    <div class="container fade-up">
+      <h2>Parlons de votre scierie</h2>
+      <p>Une démonstration en ligne ou à votre moulin, avec vos essences et vos grades.</p>
+      <a href="contact.html" class="btn btn--white">Nous joindre</a>
+      <a href="contact.html#demo" class="btn btn--hero">Demander une démo</a>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <h4>G.A. Logix Logiciels</h4>
+          <p>Spécialistes de la conception de logiciels pour les forestiers. Nous développons des solutions innovantes pour la collecte et la gestion de données forestières.</p>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <p>100 route 165 Sud<br>Plessisville, Québec<br>G6L 2Y2</p>
+          <p><a href="/fr/contact.html">Nous contacter</a></p>
+          <p><a href="tel:8192522000">819-252-2000</a></p>
+        </div>
+        <div>
+          <h4>Suivez-nous</h4>
+          <div class="social">
+            <a href="https://www.facebook.com/GALogix" target="_blank" aria-label="Facebook">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+            </a>
+            <a href="https://www.linkedin.com/company/galogix" target="_blank" aria-label="LinkedIn">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+            </a>
+            <a href="https://www.youtube.com/@GALogix" target="_blank" aria-label="YouTube">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 00-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 00.502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 002.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 002.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        &copy; 2026 G.A. Logix Logiciels inc. Tous droits réservés. &nbsp;|&nbsp; <a href="/fr/politique-confidentialite.html">Politique de confidentialité</a> &nbsp;|&nbsp; <a href="#" onclick="if(window.galogixOpenCookieSettings)window.galogixOpenCookieSettings();return false;">Gérer mes cookies</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== SCRIPTS ===== -->
+  <script>
+    // Mobile menu toggle
+    document.getElementById('hamburger').addEventListener('click', function () {
+      document.getElementById('nav').classList.toggle('nav--open');
+      // Close all open dropdowns when closing the menu
+      if (!document.getElementById('nav').classList.contains('nav--open')) {
+        document.querySelectorAll('.nav__dropdown--open').forEach(function(d) {
+          d.classList.remove('nav__dropdown--open');
+        });
+        document.querySelectorAll('.nav__link--expanded').forEach(function(l) {
+          l.classList.remove('nav__link--expanded');
+        });
+      }
+    });
+
+    // Mobile dropdown toggle
+    (function() {
+      var isMobile = function() { return window.matchMedia('(max-width: 75em)').matches; };
+      document.querySelectorAll('.nav__item').forEach(function(item) {
+        var dropdown = item.querySelector('.nav__dropdown');
+        if (!dropdown) return;
+        var link = item.querySelector('.nav__link');
+        link.addEventListener('click', function(e) {
+          if (!isMobile()) return;
+          if (!dropdown.classList.contains('nav__dropdown--open')) {
+            // Close other open dropdowns
+            document.querySelectorAll('.nav__dropdown--open').forEach(function(d) {
+              d.classList.remove('nav__dropdown--open');
+            });
+            document.querySelectorAll('.nav__link--expanded').forEach(function(l) {
+              l.classList.remove('nav__link--expanded');
+            });
+            // Open this dropdown
+            dropdown.classList.add('nav__dropdown--open');
+            link.classList.add('nav__link--expanded');
+            e.preventDefault();
+          }
+        });
+      });
+    })();
+
+    // Header scroll effect
+    window.addEventListener('scroll', function() {
+      document.getElementById('header').classList.toggle('header--scrolled', window.scrollY > 50);
+    });
+
+    // Scroll fade-in animation
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+        }
+      });
+    }, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
+
+    document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
+  </script>
+
+</body>
+</html>
