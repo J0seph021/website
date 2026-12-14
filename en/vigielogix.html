@@ -9,10 +9,10 @@
   <link rel="icon" type="image/png" sizes="96x96" href="../favicon-96x96.png">
   <link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png">
   <link rel="manifest" href="../site.webmanifest">
-  <meta name="description" content="VigieLogix brings your job sites, machine GPS tracks, worked area and reports together in a web portal you share with your job providers.">
+  <meta name="description" content="VigieLogix brings your job sites, GPS tracks, worked area, Bavard, field forms, transport slips and invoicing together in a web portal you share with your job providers.">
   <meta property="og:title" content="VigieLogix: Web Portal for Forestry Job Site Tracking | G.A. Logix">
   <meta property="og:description" content="Your job sites, machines and production, up to date in a browser: GPS tracks, production polygon, satellite progress and reports.">
-  <meta property="og:image" content="https://www.galogix.ca/images/og-galogix.jpg">
+  <meta property="og:image" content="https://www.galogix.ca/en/images/vigielogix-og.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:url" content="https://www.galogix.ca/en/vigielogix.html">
@@ -30,7 +30,7 @@
     "name": "VigieLogix",
     "applicationCategory": "BusinessApplication",
     "operatingSystem": "Web",
-    "description": "Web portal for forestry job site tracking: machine GPS tracks, production polygon, satellite progress imagery, reports and an assistant, shared between the contractor and their job providers.",
+    "description": "Web portal for forestry job site tracking: machine GPS tracks, production polygon, satellite progress imagery, Bavard, field forms, transport slips, invoicing, reports and an assistant, shared between the contractor and their job providers.",
     "url": "https://www.galogix.ca/en/vigielogix.html",
     "inLanguage": ["fr-CA", "en-CA"],
     "offers": {
@@ -90,35 +90,9 @@
     .sl-links { margin-top: 1.25rem; font-size: .95rem; }
     .sl-links a { font-weight: 600; }
 
-    .sl-app { background: #fff; border: 1px solid #e5e7eb; border-radius: 12px; box-shadow: var(--shadow-lg); overflow: hidden; font-size: .85rem; color: var(--text-dark); line-height: 1.4; }
-    .sl-app__bar { display: flex; align-items: center; gap: 1rem; background: var(--primary); color: #fff; padding: .6rem 1rem; flex-wrap: wrap; }
-    .sl-app__brand { font-weight: 700; letter-spacing: .01em; }
-    .sl-app__tabs { display: flex; gap: .85rem; font-size: .8rem; color: rgba(255,255,255,.75); flex-wrap: wrap; }
-    .sl-app__tabs .is-on { color: #fff; border-bottom: 2px solid #7cc0f2; }
-    .sl-app__body { padding: 1rem; background: var(--bg-light); }
-    .sl-kpis { display: grid; grid-template-columns: repeat(3, 1fr); gap: .6rem; margin-bottom: .9rem; }
-    .sl-kpi { background: #fff; border: 1px solid #e5e7eb; border-radius: 8px; padding: .55rem .7rem; }
-    .sl-kpi span { display: block; font-size: .72rem; color: var(--text-muted); }
-    .sl-kpi strong { font-size: 1.15rem; color: var(--primary); white-space: nowrap; }
-    .sl-table { width: 100%; border-collapse: collapse; background: #fff; border: 1px solid #e5e7eb; border-radius: 8px; overflow: hidden; }
-    .sl-table th { text-align: left; font-size: .72rem; text-transform: uppercase; letter-spacing: .04em; color: var(--text-muted); background: var(--bg-warm); padding: .45rem .6rem; }
-    .sl-table td { padding: .45rem .6rem; border-top: 1px solid #eef1f4; white-space: nowrap; }
-    .sl-table td.num, .sl-table th.num { text-align: right; font-variant-numeric: tabular-nums; }
+    .vl-shot { margin: 0; background: #fff; border: 1px solid #e5e7eb; border-radius: 12px; box-shadow: var(--shadow-lg); overflow: hidden; }
+    .vl-shot img { display: block; width: 100%; height: auto; }
     .sl-caption { font-size: .8rem; color: var(--text-muted); text-align: center; margin-top: .6rem; }
-
-    .vl-toolbar { display: flex; justify-content: space-between; gap: .5rem; flex-wrap: wrap; font-size: .78rem; color: var(--text-muted); margin-bottom: .6rem; }
-    .vl-toolbar strong { color: var(--text-dark); }
-    .vl-map { display: block; width: 100%; height: auto; border: 1px solid #e5e7eb; border-radius: 8px; background: #e6ede4; }
-    .vl-legend { display: flex; flex-wrap: wrap; gap: .35rem .9rem; font-size: .74rem; color: var(--text-muted); margin: .55rem 0 .8rem; }
-    .vl-legend i { display: inline-block; width: 14px; height: 3px; border-radius: 2px; vertical-align: middle; margin-right: .35rem; }
-    .vl-legend i.vl-legend__area { height: 10px; background: rgba(245,200,66,.55); border: 1px solid #d9ad1f; }
-    .vl-app .sl-kpis { margin-bottom: 0; }
-
-    .vl-report { background: #fff; border: 1px solid #e5e7eb; border-radius: 12px; box-shadow: var(--shadow-lg); padding: 1rem; font-size: .85rem; color: var(--text-dark); line-height: 1.4; }
-    .vl-report__head { display: flex; justify-content: space-between; align-items: baseline; gap: .5rem; flex-wrap: wrap; border-bottom: 2px solid var(--primary); padding-bottom: .5rem; margin-bottom: .8rem; }
-    .vl-report__head strong { color: var(--primary); font-size: 1rem; }
-    .vl-report__head span { color: var(--text-muted); font-size: .78rem; }
-    .vl-report .sl-table tr.vl-total td { font-weight: 700; background: var(--bg-warm); }
 
     .sl-steps { counter-reset: sl-step; }
     .sl-steps .card { position: relative; }
@@ -129,9 +103,6 @@
     .sl-faq summary { cursor: pointer; font-weight: 600; color: var(--text-dark); }
     .sl-faq details p { margin: .75rem 0 0; }
 
-    @media (max-width: 48em) {
-      .sl-kpi strong { font-size: 1rem; }
-    }
   </style>
 </head>
 <body>
@@ -214,34 +185,10 @@
           </ul>
         </div>
         <div>
-          <div class="sl-app vl-app" role="img" aria-label="Preview of the VigieLogix map: GPS tracks of three machines inside a job site boundary, treated area in yellow, area, hours and productivity">
-            <div class="sl-app__bar">
-              <span class="sl-app__brand">VigieLogix</span>
-              <span class="sl-app__tabs"><span>Job sites</span><span class="is-on">Map</span><span>Production</span><span>Reports</span></span>
-            </div>
-            <div class="sl-app__body">
-              <div class="vl-toolbar"><strong>Job site 118 · Green Lake sector</strong><span>October 1 to 12</span></div>
-            <svg class="vl-map" viewBox="0 0 400 230" aria-hidden="true" focusable="false">
-              <rect width="400" height="230" fill="#e6ede4"/>
-              <path d="M332 16 C362 8 394 24 390 52 C386 78 354 84 336 66 C322 52 314 26 332 16 Z" fill="#cfe3f1"/>
-              <path d="M0 214 C70 196 120 184 190 186 S320 200 400 176" fill="none" stroke="#c4bdae" stroke-width="5" stroke-linecap="round"/>
-              <polygon points="56,46 282,40 300,96 286,124 60,132 48,90" fill="#f5c842" fill-opacity=".4"/>
-              <polygon points="64,142 158,138 160,170 68,174" fill="#f5c842" fill-opacity=".4"/>
-              <polygon points="38,34 296,26 322,96 300,176 64,184 26,112" fill="none" stroke="#0C4466" stroke-width="2" stroke-dasharray="6 4"/>
-              <polyline points="62,52 276,46 280,62 60,68 58,84 288,78 292,94 56,100 58,116 286,110 284,124 62,128" fill="none" stroke="#2196F3" stroke-width="2.2" stroke-linejoin="round"/>
-              <polyline points="72,148 152,144 154,158 74,162 76,170 150,168" fill="none" stroke="#a35f12" stroke-width="2.2" stroke-linejoin="round"/>
-              <polyline points="120,188 128,130 200,124 210,188 250,120 262,192" fill="none" stroke="#1a5f2a" stroke-width="2.2" stroke-linejoin="round"/>
-              <circle cx="62" cy="128" r="5" fill="#2196F3" stroke="#fff" stroke-width="2"/>
-            </svg>
-              <div class="vl-legend"><span><i style="background:#2196F3"></i>Harvester 12</span><span><i style="background:#a35f12"></i>Harvester 15</span><span><i style="background:#1a5f2a"></i>Forwarder 7</span><span><i class="vl-legend__area"></i>Treated area</span></div>
-              <div class="sl-kpis">
-                <div class="sl-kpi"><span>Treated area</span><strong>42.6 ha</strong></div>
-                <div class="sl-kpi"><span>Work hours</span><strong>118 h</strong></div>
-                <div class="sl-kpi"><span>Productivity</span><strong>0.36 ha/h</strong></div>
-              </div>
-            </div>
-          </div>
-          <p class="sl-caption">Map preview (sample data)</p>
+          <figure class="vl-shot">
+            <img src="images/vigielogix-passes-satellite.webp" alt="VigieLogix screenshot: actual passes of two harvesters over the satellite image of a demonstration job site, with the polygon of each machine" width="1168" height="643" loading="lazy" decoding="async">
+          </figure>
+          <p class="sl-caption">VigieLogix screenshot: machine passes on a demonstration job site, over satellite imagery</p>
         </div>
       </div>
     </div>
@@ -261,7 +208,7 @@
         </div>
         <div class="card fade-up">
           <h3 class="card__title">Map</h3>
-          <p>Each machine's GPS tracks, filtered by period, on the job site boundary. Add Quebec and Ontario public layers, LiDAR terrain or your own SHP, GeoJSON and KML files.</p>
+          <p>Each machine's GPS tracks, filtered by period, on the job site boundary. Add Quebec and Ontario public layers, LiDAR terrain, your organization's WFS layers or your own SHP, GeoJSON and KML files.</p>
         </div>
         <div class="card fade-up">
           <h3 class="card__title">Production polygon</h3>
@@ -273,7 +220,7 @@
         </div>
         <div class="card fade-up">
           <h3 class="card__title">Reports</h3>
-          <p>Job site report, work progress and the status of tracks received, for the period you choose. Each report copies into an email or saves as a PDF.</p>
+          <p>Job site report, Bavard, work progress and the status of tracks received, for the period you choose. Each report copies into an email or saves as a PDF.</p>
         </div>
         <div class="card fade-up">
           <h3 class="card__title">Assistant</h3>
@@ -283,8 +230,44 @@
     </div>
   </section>
 
-  <!-- ===== PRODUCTION ===== -->
+  <!-- ===== GESTION ===== -->
   <section class="section">
+    <div class="container">
+      <div class="section-heading fade-up">
+        <h2>The rest of the job, in the same place</h2>
+        <p>Machine activity, field forms, wood transport and invoicing follow the same job site.</p>
+      </div>
+      <div class="columns columns--3">
+        <div class="card fade-up">
+          <h3 class="card__title">Bavard</h3>
+          <p>Each machine's time split between work, travel, idle and off, from the tablets' accelerometer and GPS. Add a billing rate and an hourly cost to see the dollar amounts. It is the same dashboard as in SIGLogix.</p>
+        </div>
+        <div class="card fade-up">
+          <h3 class="card__title">Field forms</h3>
+          <p>Build your forms in VigieLogix, from scratch, from a description handed to AI or from an existing form, then publish them to MobileLogix phones. Responses come back with their photos and location, ready for analysis and work compliance checks.</p>
+        </div>
+        <div class="card fade-up">
+          <h3 class="card__title">Transport slips</h3>
+          <p>The digital load ticket issued in MobileLogix follows each load of wood to its destination: issued, picked up, arrived, delivered. Its QR code opens a verification page on any phone, with the scale ticket photos.</p>
+        </div>
+        <div class="card fade-up">
+          <h3 class="card__title">Invoicing</h3>
+          <p>Your customers' invoices and payments, the same ones as in ForestLogix, can be created, edited and tracked from the office or from home. This module is for the contractor only: your job providers never see it.</p>
+        </div>
+        <div class="card fade-up">
+          <h3 class="card__title">Fuel</h3>
+          <p>Fuel entries made in the field reach the portal with the rest of the job site, with no paper to collect.</p>
+        </div>
+        <div class="card fade-up">
+          <h3 class="card__title">Head data</h3>
+          <p>Harvester head volumes, when the machine sends them, tied to the block the machine was in at the time of the cut. The job provider sees them if the contractor allows it.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PRODUCTION ===== -->
+  <section class="section section--gray">
     <div class="container">
       <div class="feature feature--reverse fade-up">
         <div class="feature__text">
@@ -293,30 +276,17 @@
           <p>The production report gives the merged area, machine overlap, hours spent inside the polygons and productivity per hectare, with tables by machine, by operator and by block. Harvester head volumes are added block by block when the machine provides them.</p>
         </div>
         <div>
-          <div class="vl-report" role="img" aria-label="Preview of a VigieLogix production report: merged area, overlap, productivity and a table by machine">
-            <div class="vl-report__head"><strong>Production report</strong><span>Job site 118 · October 1 to 12</span></div>
-            <div class="sl-kpis">
-              <div class="sl-kpi"><span>Merged area</span><strong>42.6 ha</strong></div>
-              <div class="sl-kpi"><span>Overlap</span><strong>1.8 ha</strong></div>
-              <div class="sl-kpi"><span>Productivity</span><strong>0.36 ha/h</strong></div>
-            </div>
-            <table class="sl-table">
-              <thead><tr><th>Machine</th><th class="num">Area</th><th class="num">Hours</th><th class="num">ha/h</th></tr></thead>
-              <tbody>
-                <tr><td>Harvester 12</td><td class="num">27.9 ha</td><td class="num">71 h</td><td class="num">0.39</td></tr>
-                <tr><td>Harvester 15</td><td class="num">16.5 ha</td><td class="num">47 h</td><td class="num">0.35</td></tr>
-                <tr class="vl-total"><td>Merged</td><td class="num">42.6 ha</td><td class="num">118 h</td><td class="num">0.36</td></tr>
-              </tbody>
-            </table>
-          </div>
-          <p class="sl-caption">Production report preview (sample data)</p>
+          <figure class="vl-shot">
+            <img src="images/vigielogix-production-report.webp" alt="Screenshot of a VigieLogix production report: merged area of 214.77 ha, 13 blocks, overlap, hours in the polygons and productivity" width="697" height="322" loading="lazy" decoding="async">
+          </figure>
+          <p class="sl-caption">VigieLogix screenshot: the production report for the same job site</p>
         </div>
       </div>
     </div>
   </section>
 
   <!-- ===== ROLES ===== -->
-  <section class="section section--gray">
+  <section class="section">
     <div class="container">
       <div class="section-heading fade-up">
         <h2>Everyone sees what concerns them</h2>
@@ -325,11 +295,11 @@
       <div class="columns columns--3">
         <div class="card fade-up">
           <h3 class="card__title">The contractor</h3>
-          <p>Sees and manages everything about their job sites: files, employees, equipment, tracks, production and reports.</p>
+          <p>Sees and manages everything about their job sites: files, employees, equipment, tracks, production, fuel, invoices and reports.</p>
         </div>
         <div class="card fade-up">
           <h3 class="card__title">The job provider</h3>
-          <p>Sees the map and the job sites it is listed on, and manages its organization's accounts. With control access, it also sees production, but never the contractor's expenses or personal data.</p>
+          <p>Sees the map, Bavard and the job sites it is listed on, and manages its organization's accounts. With control access, it also sees production, but never the contractor's expenses or personal data.</p>
         </div>
         <div class="card fade-up">
           <h3 class="card__title">Viewers and visitors</h3>
@@ -340,7 +310,7 @@
   </section>
 
   <!-- ===== HOW IT WORKS ===== -->
-  <section class="section">
+  <section class="section section--gray">
     <div class="container">
       <div class="section-heading fade-up">
         <h2>How it works</h2>
@@ -363,7 +333,7 @@
   </section>
 
   <!-- ===== FAQ ===== -->
-  <section class="section section--gray">
+  <section class="section">
     <div class="container" style="max-width: 860px;">
       <div class="section-heading fade-up">
         <h2>Frequently asked questions</h2>

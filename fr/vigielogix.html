@@ -9,10 +9,10 @@
   <link rel="icon" type="image/png" sizes="96x96" href="../favicon-96x96.png">
   <link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png">
   <link rel="manifest" href="../site.webmanifest">
-  <meta name="description" content="VigieLogix réunit vos chantiers, les traces GPS des machines, la superficie travaillée et les rapports dans un portail Web partagé avec vos donneurs d'ouvrage.">
+  <meta name="description" content="VigieLogix réunit vos chantiers, les traces GPS, la superficie travaillée, le Bavard, les formulaires, les feuillets de transport et la facturation dans un portail Web partagé avec vos donneurs d'ouvrage.">
   <meta property="og:title" content="VigieLogix : portail Web de suivi des chantiers forestiers | G.A. Logix">
   <meta property="og:description" content="Vos chantiers, vos machines et votre production, à jour dans un navigateur : traces GPS, polygone de production, avancement par satellite et rapports.">
-  <meta property="og:image" content="https://www.galogix.ca/images/og-galogix.jpg">
+  <meta property="og:image" content="https://www.galogix.ca/fr/images/vigielogix-og.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:url" content="https://www.galogix.ca/fr/vigielogix.html">
@@ -30,7 +30,7 @@
     "name": "VigieLogix",
     "applicationCategory": "BusinessApplication",
     "operatingSystem": "Web",
-    "description": "Portail Web de suivi des chantiers forestiers : traces GPS des machines, polygone de production, avancement par imagerie satellite, rapports et assistant, partagé entre l'entrepreneur et ses donneurs d'ouvrage.",
+    "description": "Portail Web de suivi des chantiers forestiers : traces GPS des machines, polygone de production, avancement par imagerie satellite, Bavard, formulaires terrain, feuillets de transport, facturation, rapports et assistant, partagé entre l'entrepreneur et ses donneurs d'ouvrage.",
     "url": "https://www.galogix.ca/fr/vigielogix.html",
     "inLanguage": ["fr-CA", "en-CA"],
     "offers": {
@@ -90,35 +90,9 @@
     .sl-links { margin-top: 1.25rem; font-size: .95rem; }
     .sl-links a { font-weight: 600; }
 
-    .sl-app { background: #fff; border: 1px solid #e5e7eb; border-radius: 12px; box-shadow: var(--shadow-lg); overflow: hidden; font-size: .85rem; color: var(--text-dark); line-height: 1.4; }
-    .sl-app__bar { display: flex; align-items: center; gap: 1rem; background: var(--primary); color: #fff; padding: .6rem 1rem; flex-wrap: wrap; }
-    .sl-app__brand { font-weight: 700; letter-spacing: .01em; }
-    .sl-app__tabs { display: flex; gap: .85rem; font-size: .8rem; color: rgba(255,255,255,.75); flex-wrap: wrap; }
-    .sl-app__tabs .is-on { color: #fff; border-bottom: 2px solid #7cc0f2; }
-    .sl-app__body { padding: 1rem; background: var(--bg-light); }
-    .sl-kpis { display: grid; grid-template-columns: repeat(3, 1fr); gap: .6rem; margin-bottom: .9rem; }
-    .sl-kpi { background: #fff; border: 1px solid #e5e7eb; border-radius: 8px; padding: .55rem .7rem; }
-    .sl-kpi span { display: block; font-size: .72rem; color: var(--text-muted); }
-    .sl-kpi strong { font-size: 1.15rem; color: var(--primary); white-space: nowrap; }
-    .sl-table { width: 100%; border-collapse: collapse; background: #fff; border: 1px solid #e5e7eb; border-radius: 8px; overflow: hidden; }
-    .sl-table th { text-align: left; font-size: .72rem; text-transform: uppercase; letter-spacing: .04em; color: var(--text-muted); background: var(--bg-warm); padding: .45rem .6rem; }
-    .sl-table td { padding: .45rem .6rem; border-top: 1px solid #eef1f4; white-space: nowrap; }
-    .sl-table td.num, .sl-table th.num { text-align: right; font-variant-numeric: tabular-nums; }
+    .vl-shot { margin: 0; background: #fff; border: 1px solid #e5e7eb; border-radius: 12px; box-shadow: var(--shadow-lg); overflow: hidden; }
+    .vl-shot img { display: block; width: 100%; height: auto; }
     .sl-caption { font-size: .8rem; color: var(--text-muted); text-align: center; margin-top: .6rem; }
-
-    .vl-toolbar { display: flex; justify-content: space-between; gap: .5rem; flex-wrap: wrap; font-size: .78rem; color: var(--text-muted); margin-bottom: .6rem; }
-    .vl-toolbar strong { color: var(--text-dark); }
-    .vl-map { display: block; width: 100%; height: auto; border: 1px solid #e5e7eb; border-radius: 8px; background: #e6ede4; }
-    .vl-legend { display: flex; flex-wrap: wrap; gap: .35rem .9rem; font-size: .74rem; color: var(--text-muted); margin: .55rem 0 .8rem; }
-    .vl-legend i { display: inline-block; width: 14px; height: 3px; border-radius: 2px; vertical-align: middle; margin-right: .35rem; }
-    .vl-legend i.vl-legend__area { height: 10px; background: rgba(245,200,66,.55); border: 1px solid #d9ad1f; }
-    .vl-app .sl-kpis { margin-bottom: 0; }
-
-    .vl-report { background: #fff; border: 1px solid #e5e7eb; border-radius: 12px; box-shadow: var(--shadow-lg); padding: 1rem; font-size: .85rem; color: var(--text-dark); line-height: 1.4; }
-    .vl-report__head { display: flex; justify-content: space-between; align-items: baseline; gap: .5rem; flex-wrap: wrap; border-bottom: 2px solid var(--primary); padding-bottom: .5rem; margin-bottom: .8rem; }
-    .vl-report__head strong { color: var(--primary); font-size: 1rem; }
-    .vl-report__head span { color: var(--text-muted); font-size: .78rem; }
-    .vl-report .sl-table tr.vl-total td { font-weight: 700; background: var(--bg-warm); }
 
     .sl-steps { counter-reset: sl-step; }
     .sl-steps .card { position: relative; }
@@ -129,9 +103,6 @@
     .sl-faq summary { cursor: pointer; font-weight: 600; color: var(--text-dark); }
     .sl-faq details p { margin: .75rem 0 0; }
 
-    @media (max-width: 48em) {
-      .sl-kpi strong { font-size: 1rem; }
-    }
   </style>
 </head>
 <body>
@@ -214,34 +185,10 @@
           </ul>
         </div>
         <div>
-          <div class="sl-app vl-app" role="img" aria-label="Aperçu de la Cartographie de VigieLogix : traces GPS de trois machines sur les limites d'un chantier, superficie traitée en jaune, superficie, heures et rendement">
-            <div class="sl-app__bar">
-              <span class="sl-app__brand">VigieLogix</span>
-              <span class="sl-app__tabs"><span>Chantiers</span><span class="is-on">Cartographie</span><span>Production</span><span>Rapports</span></span>
-            </div>
-            <div class="sl-app__body">
-              <div class="vl-toolbar"><strong>Chantier 118 · Secteur Lac Vert</strong><span>Du 1<sup>er</sup> au 12 octobre</span></div>
-            <svg class="vl-map" viewBox="0 0 400 230" aria-hidden="true" focusable="false">
-              <rect width="400" height="230" fill="#e6ede4"/>
-              <path d="M332 16 C362 8 394 24 390 52 C386 78 354 84 336 66 C322 52 314 26 332 16 Z" fill="#cfe3f1"/>
-              <path d="M0 214 C70 196 120 184 190 186 S320 200 400 176" fill="none" stroke="#c4bdae" stroke-width="5" stroke-linecap="round"/>
-              <polygon points="56,46 282,40 300,96 286,124 60,132 48,90" fill="#f5c842" fill-opacity=".4"/>
-              <polygon points="64,142 158,138 160,170 68,174" fill="#f5c842" fill-opacity=".4"/>
-              <polygon points="38,34 296,26 322,96 300,176 64,184 26,112" fill="none" stroke="#0C4466" stroke-width="2" stroke-dasharray="6 4"/>
-              <polyline points="62,52 276,46 280,62 60,68 58,84 288,78 292,94 56,100 58,116 286,110 284,124 62,128" fill="none" stroke="#2196F3" stroke-width="2.2" stroke-linejoin="round"/>
-              <polyline points="72,148 152,144 154,158 74,162 76,170 150,168" fill="none" stroke="#a35f12" stroke-width="2.2" stroke-linejoin="round"/>
-              <polyline points="120,188 128,130 200,124 210,188 250,120 262,192" fill="none" stroke="#1a5f2a" stroke-width="2.2" stroke-linejoin="round"/>
-              <circle cx="62" cy="128" r="5" fill="#2196F3" stroke="#fff" stroke-width="2"/>
-            </svg>
-              <div class="vl-legend"><span><i style="background:#2196F3"></i>Abatteuse 12</span><span><i style="background:#a35f12"></i>Abatteuse 15</span><span><i style="background:#1a5f2a"></i>Porteur 7</span><span><i class="vl-legend__area"></i>Superficie traitée</span></div>
-              <div class="sl-kpis">
-                <div class="sl-kpi"><span>Superficie traitée</span><strong>42,6 ha</strong></div>
-                <div class="sl-kpi"><span>Heures de travail</span><strong>118 h</strong></div>
-                <div class="sl-kpi"><span>Rendement</span><strong>0,36 ha/h</strong></div>
-              </div>
-            </div>
-          </div>
-          <p class="sl-caption">Aperçu de la Cartographie (données d'exemple)</p>
+          <figure class="vl-shot">
+            <img src="images/vigielogix-passes-satellite.webp" alt="Capture de VigieLogix : passes réelles de deux abatteuses sur l'image satellite d'un chantier de démonstration, avec le polygone de chaque machine" width="1168" height="643" loading="lazy" decoding="async">
+          </figure>
+          <p class="sl-caption">Capture de VigieLogix : les passes des machines d'un chantier de démonstration, sur l'image satellite</p>
         </div>
       </div>
     </div>
@@ -261,7 +208,7 @@
         </div>
         <div class="card fade-up">
           <h3 class="card__title">Cartographie</h3>
-          <p>Les traces GPS de chaque machine, filtrées par période, sur les limites du chantier. Ajoutez les couches publiques du Québec et de l'Ontario, le relief LiDAR ou vos propres fichiers SHP, GeoJSON et KML.</p>
+          <p>Les traces GPS de chaque machine, filtrées par période, sur les limites du chantier. Ajoutez les couches publiques du Québec et de l'Ontario, le relief LiDAR, les couches WFS de votre organisation ou vos propres fichiers SHP, GeoJSON et KML.</p>
         </div>
         <div class="card fade-up">
           <h3 class="card__title">Polygone de production</h3>
@@ -273,7 +220,7 @@
         </div>
         <div class="card fade-up">
           <h3 class="card__title">Rapports</h3>
-          <p>Rapport de chantier, avancement des travaux et état des traces reçues, pour la période choisie. Chaque rapport se copie dans un courriel ou s'enregistre en PDF.</p>
+          <p>Rapport de chantier, Bavard, avancement des travaux et état des traces reçues, pour la période choisie. Chaque rapport se copie dans un courriel ou s'enregistre en PDF.</p>
         </div>
         <div class="card fade-up">
           <h3 class="card__title">Assistant</h3>
@@ -283,8 +230,44 @@
     </div>
   </section>
 
-  <!-- ===== PRODUCTION ===== -->
+  <!-- ===== GESTION ===== -->
   <section class="section">
+    <div class="container">
+      <div class="section-heading fade-up">
+        <h2>Le reste de la gestion, au même endroit</h2>
+        <p>L'activité des machines, les formulaires du terrain, le transport du bois et la facturation suivent le même chantier.</p>
+      </div>
+      <div class="columns columns--3">
+        <div class="card fade-up">
+          <h3 class="card__title">Bavard</h3>
+          <p>Le temps de chaque machine, réparti entre travail, déplacement, ralenti et arrêt, d'après l'accéléromètre des tablettes et le GPS. Ajoutez un taux facturé et un coût horaire pour voir les montants. C'est le même tableau de bord que dans SIGLogix.</p>
+        </div>
+        <div class="card fade-up">
+          <h3 class="card__title">Formulaires terrain</h3>
+          <p>Bâtissez vos formulaires dans VigieLogix, à partir de zéro, d'une description confiée à l'IA ou d'un formulaire existant, puis publiez-les vers les téléphones MobileLogix. Les réponses reviennent avec leurs photos et leur position, prêtes pour l'analyse et le suivi de la conformité des travaux.</p>
+        </div>
+        <div class="card fade-up">
+          <h3 class="card__title">Feuillets de transport</h3>
+          <p>Le feuillet émis dans MobileLogix suit chaque voyage de bois jusqu'à sa destination : émis, pris en charge, arrivé, livré. Son code QR ouvre une page de vérification sur n'importe quel téléphone, avec les photos du billet de balance.</p>
+        </div>
+        <div class="card fade-up">
+          <h3 class="card__title">Facturation</h3>
+          <p>Les factures et les paiements de vos clients, les mêmes que dans ForestLogix, se créent, se modifient et se suivent du bureau comme de la maison. Ce module est réservé à l'entrepreneur : vos donneurs d'ouvrage n'y ont jamais accès.</p>
+        </div>
+        <div class="card fade-up">
+          <h3 class="card__title">Carburant</h3>
+          <p>Les entrées de carburant faites sur le terrain arrivent au portail avec le reste du chantier, sans papier à ramasser.</p>
+        </div>
+        <div class="card fade-up">
+          <h3 class="card__title">Données de tête</h3>
+          <p>Les volumes de la tête d'abatteuse, quand la machine les transmet, rattachés au bloc où elle se trouvait au moment de la coupe. Le donneur d'ouvrage les consulte si l'entrepreneur le permet.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PRODUCTION ===== -->
+  <section class="section section--gray">
     <div class="container">
       <div class="feature feature--reverse fade-up">
         <div class="feature__text">
@@ -293,30 +276,17 @@
           <p>Le rapport de production donne la superficie fusionnée, le chevauchement des machines, les heures passées dans les polygones et le rendement à l'hectare, avec des tableaux par machine, par opérateur et par bloc. Les volumes de la tête d'abatteuse s'y ajoutent, bloc par bloc, quand la machine les transmet.</p>
         </div>
         <div>
-          <div class="vl-report" role="img" aria-label="Aperçu d'un rapport de production VigieLogix : superficie fusionnée, chevauchement, rendement et tableau par machine">
-            <div class="vl-report__head"><strong>Rapport de production</strong><span>Chantier 118 · du 1<sup>er</sup> au 12 octobre</span></div>
-            <div class="sl-kpis">
-              <div class="sl-kpi"><span>Superficie fusionnée</span><strong>42,6 ha</strong></div>
-              <div class="sl-kpi"><span>Chevauchement</span><strong>1,8 ha</strong></div>
-              <div class="sl-kpi"><span>Rendement</span><strong>0,36 ha/h</strong></div>
-            </div>
-            <table class="sl-table">
-              <thead><tr><th>Machine</th><th class="num">Superficie</th><th class="num">Heures</th><th class="num">ha/h</th></tr></thead>
-              <tbody>
-                <tr><td>Abatteuse 12</td><td class="num">27,9 ha</td><td class="num">71 h</td><td class="num">0,39</td></tr>
-                <tr><td>Abatteuse 15</td><td class="num">16,5 ha</td><td class="num">47 h</td><td class="num">0,35</td></tr>
-                <tr class="vl-total"><td>Fusion</td><td class="num">42,6 ha</td><td class="num">118 h</td><td class="num">0,36</td></tr>
-              </tbody>
-            </table>
-          </div>
-          <p class="sl-caption">Aperçu d'un rapport de production (données d'exemple)</p>
+          <figure class="vl-shot">
+            <img src="images/vigielogix-rapport-production.webp" alt="Capture d'un rapport de production VigieLogix : superficie fusionnée de 214,77 ha, 13 blocs, chevauchement, heures dans les polygones et rendement" width="697" height="322" loading="lazy" decoding="async">
+          </figure>
+          <p class="sl-caption">Capture de VigieLogix : le rapport de production du même chantier</p>
         </div>
       </div>
     </div>
   </section>
 
   <!-- ===== RÔLES ===== -->
-  <section class="section section--gray">
+  <section class="section">
     <div class="container">
       <div class="section-heading fade-up">
         <h2>Chacun voit ce qui le concerne</h2>
@@ -325,11 +295,11 @@
       <div class="columns columns--3">
         <div class="card fade-up">
           <h3 class="card__title">L'entrepreneur</h3>
-          <p>Voit et gère tout ce qui touche ses chantiers : fiches, employés, équipements, traces, production et rapports.</p>
+          <p>Voit et gère tout ce qui touche ses chantiers : fiches, employés, équipements, traces, production, carburant, factures et rapports.</p>
         </div>
         <div class="card fade-up">
           <h3 class="card__title">Le donneur d'ouvrage</h3>
-          <p>Voit la carte et les chantiers où il est inscrit, et gère les comptes de son organisation. Avec un accès de contrôle, il consulte aussi la production, sans jamais voir les dépenses ni les données personnelles de l'entrepreneur.</p>
+          <p>Voit la carte, le Bavard et les chantiers où il est inscrit, et gère les comptes de son organisation. Avec un accès de contrôle, il consulte aussi la production, sans jamais voir les dépenses ni les données personnelles de l'entrepreneur.</p>
         </div>
         <div class="card fade-up">
           <h3 class="card__title">Lecteurs et visiteurs</h3>
@@ -340,7 +310,7 @@
   </section>
 
   <!-- ===== FONCTIONNEMENT ===== -->
-  <section class="section">
+  <section class="section section--gray">
     <div class="container">
       <div class="section-heading fade-up">
         <h2>Comment ça fonctionne</h2>
@@ -363,7 +333,7 @@
   </section>
 
   <!-- ===== FAQ ===== -->
-  <section class="section section--gray">
+  <section class="section">
     <div class="container" style="max-width: 860px;">
       <div class="section-heading fade-up">
         <h2>Questions fréquentes</h2>
