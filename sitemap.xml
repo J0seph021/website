@@ -310,6 +310,14 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://www.galogix.ca/en/blog-transformation-numerique.html"/>
   </url>
   <url>
+    <loc>https://www.galogix.ca/fr/blog-vigielogix-nouveautes-automne-2026.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.galogix.ca/fr/blog-vigielogix-nouveautes-automne-2026.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.galogix.ca/en/blog-vigielogix-fall-2026-updates.html"/>
+  </url>
+  <url>
     <loc>https://www.galogix.ca/en/</loc>
     <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
@@ -636,6 +644,14 @@
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.galogix.ca/fr/blog-transformation-numerique.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.galogix.ca/en/blog-transformation-numerique.html"/>
+  </url>
+  <url>
+    <loc>https://www.galogix.ca/en/blog-vigielogix-fall-2026-updates.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.galogix.ca/fr/blog-vigielogix-nouveautes-automne-2026.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.galogix.ca/en/blog-vigielogix-fall-2026-updates.html"/>
   </url>
 
 </urlset>
