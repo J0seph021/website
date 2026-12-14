@@ -100,63 +100,63 @@
   <style>
     /* ===== ScierieLogix : aperçus d'écran et éléments propres à cette page ===== */
     .sl-tags { display: flex; flex-wrap: wrap; gap: .5rem; margin: 1.25rem 0 0; }
-    .sl-tags li { background: #F3EDE3; color: #6B4423; border: 1px solid #E5DDD0; border-radius: 999px; padding: .3rem .85rem; font-size: .9rem; font-weight: 600; }
+    .sl-tags li { background: var(--bg-warm); color: var(--primary); border: 1px solid #d6e2ec; border-radius: 999px; padding: .3rem .85rem; font-size: .9rem; font-weight: 600; }
     .sl-links { margin-top: 1.25rem; font-size: .95rem; }
     .sl-links a { font-weight: 600; }
 
-    .sl-app { background: #fff; border: 1px solid #E5DDD0; border-radius: 12px; box-shadow: var(--shadow-lg); overflow: hidden; font-size: .85rem; color: #2B2118; line-height: 1.4; }
-    .sl-app__bar { display: flex; align-items: center; gap: 1rem; background: #6B4423; color: #fff; padding: .6rem 1rem; flex-wrap: wrap; }
+    .sl-app { background: #fff; border: 1px solid #e5e7eb; border-radius: 12px; box-shadow: var(--shadow-lg); overflow: hidden; font-size: .85rem; color: var(--text-dark); line-height: 1.4; }
+    .sl-app__bar { display: flex; align-items: center; gap: 1rem; background: var(--primary); color: #fff; padding: .6rem 1rem; flex-wrap: wrap; }
     .sl-app__brand { font-weight: 700; letter-spacing: .01em; }
     .sl-app__tabs { display: flex; gap: .85rem; font-size: .8rem; color: rgba(255,255,255,.75); flex-wrap: wrap; }
-    .sl-app__tabs .is-on { color: #fff; border-bottom: 2px solid #D4A574; }
-    .sl-app__body { padding: 1rem; background: #FAF7F2; }
+    .sl-app__tabs .is-on { color: #fff; border-bottom: 2px solid #7cc0f2; }
+    .sl-app__body { padding: 1rem; background: var(--bg-light); }
     .sl-kpis { display: grid; grid-template-columns: repeat(3, 1fr); gap: .6rem; margin-bottom: .9rem; }
-    .sl-kpi { background: #fff; border: 1px solid #E5DDD0; border-radius: 8px; padding: .55rem .7rem; }
-    .sl-kpi span { display: block; font-size: .72rem; color: #6E5A47; }
-    .sl-kpi strong { font-size: 1.15rem; color: #2B2118; }
-    .sl-table { width: 100%; border-collapse: collapse; background: #fff; border: 1px solid #E5DDD0; border-radius: 8px; overflow: hidden; }
-    .sl-table th { text-align: left; font-size: .72rem; text-transform: uppercase; letter-spacing: .04em; color: #6E5A47; background: #F3EDE3; padding: .45rem .6rem; }
-    .sl-table td { padding: .45rem .6rem; border-top: 1px solid #EFE8DC; white-space: nowrap; }
+    .sl-kpi { background: #fff; border: 1px solid #e5e7eb; border-radius: 8px; padding: .55rem .7rem; }
+    .sl-kpi span { display: block; font-size: .72rem; color: var(--text-muted); }
+    .sl-kpi strong { font-size: 1.15rem; color: var(--primary); }
+    .sl-table { width: 100%; border-collapse: collapse; background: #fff; border: 1px solid #e5e7eb; border-radius: 8px; overflow: hidden; }
+    .sl-table th { text-align: left; font-size: .72rem; text-transform: uppercase; letter-spacing: .04em; color: var(--text-muted); background: var(--bg-warm); padding: .45rem .6rem; }
+    .sl-table td { padding: .45rem .6rem; border-top: 1px solid #eef1f4; white-space: nowrap; }
     .sl-table td.num { text-align: right; font-variant-numeric: tabular-nums; }
     .sl-st { display: inline-block; font-size: .72rem; font-weight: 600; padding: .1rem .5rem; border-radius: 999px; }
-    .sl-st--ok { background: #E3EEE2; color: #2F5233; }
-    .sl-st--kiln { background: #F6E9D6; color: #B07F3A; }
+    .sl-st--ok { background: #e3f1e6; color: var(--green); }
+    .sl-st--kiln { background: #fdf0dc; color: #a35f12; }
     .sl-st--res { background: #E8E4F2; color: #4B3F7A; }
-    .sl-st--out { background: #ECE7E0; color: #6E5A47; }
+    .sl-st--out { background: #eef1f4; color: var(--text-muted); }
     .sl-caption { font-size: .8rem; color: var(--text-muted); text-align: center; margin-top: .6rem; }
 
-    .sl-phone { width: 270px; max-width: 100%; margin: 0 auto; background: #14241A; border-radius: 34px; padding: 12px; box-shadow: var(--shadow-lg); }
-    .sl-phone__screen { background: #fff; border-radius: 24px; overflow: hidden; font-size: .85rem; color: #2B2118; line-height: 1.4; }
-    .sl-phone__top { background: #6B4423; color: #fff; padding: .8rem 1rem .7rem; }
+    .sl-phone { width: 270px; max-width: 100%; margin: 0 auto; background: #1f2933; border-radius: 34px; padding: 12px; box-shadow: var(--shadow-lg); }
+    .sl-phone__screen { background: #fff; border-radius: 24px; overflow: hidden; font-size: .85rem; color: var(--text-dark); line-height: 1.4; }
+    .sl-phone__top { background: var(--primary); color: #fff; padding: .8rem 1rem .7rem; }
     .sl-phone__top strong { display: block; font-size: 1rem; }
     .sl-phone__off { display: inline-block; margin-top: .3rem; font-size: .72rem; background: rgba(255,255,255,.18); border-radius: 999px; padding: .1rem .55rem; }
     .sl-phone__body { padding: .8rem 1rem 1rem; }
-    .sl-phone__spec { font-size: .78rem; color: #6E5A47; margin-bottom: .6rem; }
+    .sl-phone__spec { font-size: .78rem; color: var(--text-muted); margin-bottom: .6rem; }
     .sl-tally { width: 100%; border-collapse: collapse; margin-bottom: .7rem; }
-    .sl-tally td { padding: .28rem 0; border-bottom: 1px solid #EFE8DC; }
+    .sl-tally td { padding: .28rem 0; border-bottom: 1px solid #eef1f4; }
     .sl-tally td:last-child { text-align: right; font-weight: 600; font-variant-numeric: tabular-nums; }
     .sl-phone__sum { display: flex; justify-content: space-between; font-weight: 700; margin-bottom: .8rem; }
-    .sl-phone__btn { display: block; text-align: center; background: #2F5233; color: #fff; border-radius: 10px; padding: .55rem; font-weight: 600; }
+    .sl-phone__btn { display: block; text-align: center; background: var(--green); color: #fff; border-radius: 10px; padding: .55rem; font-weight: 600; }
 
     .sl-steps { counter-reset: sl-step; }
     .sl-steps .card { position: relative; }
     .sl-steps .card__title { text-align: left; }
-    .sl-steps .card__title::before { counter-increment: sl-step; content: "0" counter(sl-step); display: block; font-family: 'Figtree', sans-serif; font-size: .8rem; font-weight: 700; letter-spacing: .08em; color: #B07F3A; margin-bottom: .25rem; }
+    .sl-steps .card__title::before { counter-increment: sl-step; content: "0" counter(sl-step); display: block; font-family: 'Figtree', sans-serif; font-size: .8rem; font-weight: 700; letter-spacing: .08em; color: var(--primary-light); margin-bottom: .25rem; }
 
     .sl-apps { display: grid; grid-template-columns: repeat(2, 1fr); gap: .75rem 1.5rem; margin: 1.25rem 0; }
     .sl-apps li { font-size: .98rem; }
     .sl-apps strong { display: block; color: var(--text-dark); }
 
-    .sl-quote { background: #fff; border-left: 4px solid #B07F3A; border-radius: 8px; padding: .6rem 1rem; margin-bottom: .6rem; box-shadow: var(--shadow-sm); font-style: italic; color: var(--text-dark); }
+    .sl-quote { background: #fff; border-left: 4px solid var(--primary-light); border-radius: 8px; padding: .6rem 1rem; margin-bottom: .6rem; box-shadow: var(--shadow-sm); font-style: italic; color: var(--text-dark); }
 
     .sl-faq details { background: #fff; border: 1px solid #e5e7eb; border-radius: 10px; padding: 1rem 1.25rem; margin-bottom: .75rem; }
     .sl-faq summary { cursor: pointer; font-weight: 600; color: var(--text-dark); }
     .sl-faq details p { margin: .75rem 0 0; }
 
     /* Vidéo : prête à recevoir la vidéo de présentation */
-    .sl-video { position: relative; width: 100%; max-width: 960px; margin: 0 auto; aspect-ratio: 16 / 9; border-radius: 12px; overflow: hidden; box-shadow: var(--shadow-lg); background: #14241A; }
+    .sl-video { position: relative; width: 100%; max-width: 960px; margin: 0 auto; aspect-ratio: 16 / 9; border-radius: 12px; overflow: hidden; box-shadow: var(--shadow-lg); background: #0b1f2e; }
     .sl-video iframe, .sl-video video { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
-    .sl-video-band { background: #2B2118; }
+    .sl-video-band { background: var(--primary-dark); }
     .sl-video-band .section-heading h2 { color: #fff; }
     .sl-video-band .section-heading p { color: rgba(255,255,255,.8); }
 
