@@ -103,7 +103,7 @@
   </url>
   <url>
     <loc>https://www.galogix.ca/fr/solutions.html</loc>
-    <lastmod>2026-09-15</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.galogix.ca/fr/solutions.html"/>
@@ -164,6 +164,14 @@
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.galogix.ca/fr/portfolio.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.galogix.ca/en/portfolio.html"/>
+  </url>
+  <url>
+    <loc>https://www.galogix.ca/fr/scierielogix.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.galogix.ca/fr/scierielogix.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.galogix.ca/en/lumberlogix.html"/>
   </url>
   <url>
     <loc>https://www.galogix.ca/fr/services.html</loc>
@@ -418,7 +426,7 @@
   </url>
   <url>
     <loc>https://www.galogix.ca/en/solutions.html</loc>
-    <lastmod>2026-09-15</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.galogix.ca/fr/solutions.html"/>
@@ -455,6 +463,14 @@
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.galogix.ca/fr/developpement.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.galogix.ca/en/developpement.html"/>
+  </url>
+  <url>
+    <loc>https://www.galogix.ca/en/lumberlogix.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.galogix.ca/fr/scierielogix.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.galogix.ca/en/lumberlogix.html"/>
   </url>
   <url>
     <loc>https://www.galogix.ca/en/membres.html</loc>
