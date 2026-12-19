@@ -150,6 +150,22 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://www.galogix.ca/en/membres.html"/>
   </url>
   <url>
+    <loc>https://www.galogix.ca/fr/mobilelogix-conditions-utilisation.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://www.galogix.ca/fr/mobilelogix-conditions-utilisation.html"/>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://www.galogix.ca/en/mobilelogix-terms-of-use.html"/>
+  </url>
+  <url>
+    <loc>https://www.galogix.ca/fr/mobilelogix-confidentialite.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://www.galogix.ca/fr/mobilelogix-confidentialite.html"/>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://www.galogix.ca/en/mobilelogix-privacy.html"/>
+  </url>
+  <url>
     <loc>https://www.galogix.ca/fr/politique-confidentialite.html</loc>
     <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
@@ -492,6 +508,22 @@
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.galogix.ca/fr/membres.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.galogix.ca/en/membres.html"/>
+  </url>
+  <url>
+    <loc>https://www.galogix.ca/en/mobilelogix-privacy.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://www.galogix.ca/fr/mobilelogix-confidentialite.html"/>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://www.galogix.ca/en/mobilelogix-privacy.html"/>
+  </url>
+  <url>
+    <loc>https://www.galogix.ca/en/mobilelogix-terms-of-use.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://www.galogix.ca/fr/mobilelogix-conditions-utilisation.html"/>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://www.galogix.ca/en/mobilelogix-terms-of-use.html"/>
   </url>
   <url>
     <loc>https://www.galogix.ca/en/portfolio.html</loc>
